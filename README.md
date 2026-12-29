@@ -14,12 +14,14 @@ As of 2026-12-29, Sony lists **4.00** for the A7R V and **1.02** for the A7R VI.
 | BIONZ XR2 comparison | A7 V 2.00 extraction and English resources verified. Sony's A7 V, A7R VI, and FX5 source archives contain closely related Linux 5.15.179 trees. | [Comparison and α6700 report](docs/research/2026-12-07-bionz-xr2-and-language-comparison.md) |
 | A7R V 4.00 | Decryption with `CXD90057_k8` and file extraction succeeded. Internal model ID `0x11030080` and version `4.00` were verified. | [Offline validation](docs/research/2026-11-05-fwtool-a7iv.md) |
 | A7R V video experiments | A PAL tester recorded 3840 × 2560 at 50p on 4.00 with intermittent activation and visible stretching. Earlier tests cover 23.98p, 25p, 59.94p, Big 6, and de-squeeze. | [50p evidence](docs/research/2026-12-29-pal-recording-and-settings.md#pal-50p-on-the-a7r-v) · [Earlier reports](docs/research/2026-12-26-a7rv-public-feature-status.md) |
-| RAW software and camera control | Darktable 5.8.0 lists R6 support with a LibRaw requirement for lossy ARW 6.0. Sony's Camera Remote SDK supports both models, and Camset 0.7.1 ships an R5 4.00 definition. | [Software compatibility](docs/research/2026-12-26-a7rv-a7rvi-comparison.md#raw-software-and-camera-control) |
+| RAW decoding | DNGLab 0.9.0 decoded all 21 public ARWs and preserved their pixel checksums through DNG conversion. Core Image rendered all 21 pairs on macOS 27.2.1. Samples identify R5 1.00 and R6 1.01. | [Decoder comparison](docs/research/2026-12-29-raw-decoding.md) |
+| Camera control and settings | Sony's Camera Remote SDK supports both models. Camset 0.7.4 ships an R5 4.00 definition and has no R6 definition. | [SDK support](docs/research/2026-12-26-a7rv-a7rvi-comparison.md#raw-software-and-camera-control) · [Camset check](docs/research/2026-12-29-pal-recording-and-settings.md#camera-support-and-language) |
 | A7 IV video and stills experiments | Public hardware reports cover 29.97p open gate, 5.8K-oversampled 4K 50p, RAW video, USB-C SSD recording, and faster electronic-shutter bursts. These results apply to the cited ILCE-7M4 builds. | [December 26 review](docs/research/2026-12-26-a7-iv-public-feature-status.md) |
 | Sony LUT Camera | Direct installation on A7R V or A7R VI is unverified. The project reports A6300 validation. | [LUT applicability](docs/research/2026-11-05-sony-lut-camera.md) |
 
 ## Research records
 
+- [A7R V and VI RAW decoding and DNG conversion](docs/research/2026-12-29-raw-decoding.md) · [21 file measurements](data/2026-12-29-dnglab-decode.csv)
 - [A7R V PAL 50p footage, HEVC limits, and A7R VI settings](docs/research/2026-12-29-pal-recording-and-settings.md)
 - [A7R V and VI settings evidence, AF-C lens limits, and RAW dimensions](docs/research/2026-12-26-settings-bursts-and-raw.md)
 - [A7R V and A7R VI firmware, shooting, and software comparison](docs/research/2026-12-26-a7rv-a7rvi-comparison.md)
