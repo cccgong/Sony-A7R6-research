@@ -1,0 +1,4296 @@
+{
+  "date": "2026-12-30",
+  "environment": {
+    "python": "3.14.2"
+  },
+  "camera_archives": {
+    "r6_102": {
+      "container_type": "split_nals",
+      "na_version": 2,
+      "na_revision": 17,
+      "total_bytes": 40290512,
+      "combined_sha256": "bd6d4bbf30dd32eabe455392ac1a88e1d199e939701c67134a68f2b3800fa048",
+      "part_files": [
+        {
+          "file": "default.aa",
+          "size_bytes": 8388608,
+          "sha256": "af168b85657fc92722495635ab310dc6420ed6663cffc85d8992203a1e70775a"
+        },
+        {
+          "file": "default.ab",
+          "size_bytes": 8388608,
+          "sha256": "3a275b4b3cced3801efaa5b843fcdd15f295483e5db76a4c0b6b69ad5e08363a"
+        },
+        {
+          "file": "default.ac",
+          "size_bytes": 8388608,
+          "sha256": "df9a1394ab1cb132efc6c85bced4076117303edb0fdf4409631463b0088a90b8"
+        },
+        {
+          "file": "default.ad",
+          "size_bytes": 8388608,
+          "sha256": "d855790280e5afc7970390d8716fae06a7170517e281793ae38b941c44035945"
+        },
+        {
+          "file": "default.ae",
+          "size_bytes": 6736080,
+          "sha256": "d433288b921fd0791c7f5e59248ebd17ec5b6b483431c177caac285e8ce33f06"
+        }
+      ],
+      "dic_list_sha256": "8b85fc03cf885e479681da5765365c129a49d700c0580a19aa372ebce2ea37ca",
+      "model_id_list": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "rsc_count": 12,
+      "slot_count": 19,
+      "vpmn_versions": [
+        "0x10016"
+      ],
+      "hw_targets": [
+        "0x10000020"
+      ],
+      "rscs": [
+        {
+          "rsc_file": "AAAAAAI.rsc",
+          "sha256": "24071a22fb1af80b52a0a7df44d9e8bf00db80b8c2c2719ee3b767440830404f",
+          "ai_model_id": "AAAAAAI",
+          "ai_model_id_number": 1,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 0,
+          "slots": {}
+        },
+        {
+          "rsc_file": "AAAAAAQ.rsc",
+          "sha256": "8a22803228443e8c1357d8624cb643dcdc2f8dfabd6ed07bfe61914c64ce5101",
+          "ai_model_id": "AAAAAAQ",
+          "ai_model_id_number": 2,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 0,
+          "slots": {
+            "slot1": 5,
+            "slot2": 6
+          }
+        },
+        {
+          "rsc_file": "AAAAAAY.rsc",
+          "sha256": "7edaddf077d4e2aa61a384ad704367de743023b9b2d7ea4b0f5477881d454229",
+          "ai_model_id": "AAAAAAY",
+          "ai_model_id_number": 3,
+          "ai_model_category": 1,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 19,
+            "slot2": 20
+          }
+        },
+        {
+          "rsc_file": "AAAAABA.rsc",
+          "sha256": "24443a41361ae5d75a496978508ec6fcf0435db3037a26a3198778299ffe3b16",
+          "ai_model_id": "AAAAABA",
+          "ai_model_id_number": 4,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 14,
+            "slot2": 15
+          }
+        },
+        {
+          "rsc_file": "AAAAABI.rsc",
+          "sha256": "c25d28392c2ba151b6042a17414761e162969e6ae50c89f455af2e77f19ce29c",
+          "ai_model_id": "AAAAABI",
+          "ai_model_id_number": 5,
+          "ai_model_category": 3,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 7,
+            "slot2": 8
+          }
+        },
+        {
+          "rsc_file": "AAAAABQ.rsc",
+          "sha256": "98aeb237baa97a500328fa3cd8b2b8497deaef2346143b20698db7c2980d488c",
+          "ai_model_id": "AAAAABQ",
+          "ai_model_id_number": 6,
+          "ai_model_category": 4,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 7,
+            "slot2": 8
+          }
+        },
+        {
+          "rsc_file": "AAAAABY.rsc",
+          "sha256": "398be31be0a691f65903a60949673f64d15ad7d503a1782dd357488a21e7e9ff",
+          "ai_model_id": "AAAAABY",
+          "ai_model_id_number": 7,
+          "ai_model_category": 2,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 7,
+            "slot2": 8
+          }
+        },
+        {
+          "rsc_file": "AAAAACA.rsc",
+          "sha256": "33d94bb956767a69aa59542b52f6e324a67aced63c3332ed25cb5cbec0b6d405",
+          "ai_model_id": "AAAAACA",
+          "ai_model_id_number": 8,
+          "ai_model_category": 6,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 9
+          }
+        },
+        {
+          "rsc_file": "AAAAACI.rsc",
+          "sha256": "07aee69538100c35ea385ccfee51b59ce92e60a1c3d890a0570a029b1512fc62",
+          "ai_model_id": "AAAAACI",
+          "ai_model_id_number": 9,
+          "ai_model_category": 7,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot2": 10,
+            "slot3": 16
+          }
+        },
+        {
+          "rsc_file": "AAAAACQ.rsc",
+          "sha256": "1d34860a01075d4e1f237b2405933cd7141eb43e36d2d02c4a888d24e5900430",
+          "ai_model_id": "AAAAACQ",
+          "ai_model_id_number": 10,
+          "ai_model_category": 5,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 11,
+            "slot2": 17
+          }
+        },
+        {
+          "rsc_file": "AAAAACY.rsc",
+          "sha256": "d52fc85d1e6a1dbcf6771b1dda0b2eb25eb049e07b88f481600752b6cfdec06f",
+          "ai_model_id": "AAAAACY",
+          "ai_model_id_number": 11,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 0,
+          "slots": {}
+        },
+        {
+          "rsc_file": "AAAAADA.rsc",
+          "sha256": "a4e4f14bfbf1b7199c6b41b7f2661ff05cd1a0c4343252295890b22356b54033",
+          "ai_model_id": "AAAAADA",
+          "ai_model_id_number": 12,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 0,
+          "slots": {
+            "slot1": 21
+          }
+        }
+      ]
+    },
+    "a7v_200": {
+      "container_type": "split_nals",
+      "na_version": 2,
+      "na_revision": 14,
+      "total_bytes": 38510384,
+      "combined_sha256": "cc75c9d4c045177f7565e64851c0ec13cda4ef494cccecc89f114a1d536b6ce5",
+      "part_files": [
+        {
+          "file": "default.aa",
+          "size_bytes": 8388608,
+          "sha256": "58fdbff3596d2fb8df325d1c7a81db492f8564a7389f5d8538a9db29853a1ca5"
+        },
+        {
+          "file": "default.ab",
+          "size_bytes": 8388608,
+          "sha256": "4a1fa34e6706accd4be792e3195806af1ba96e7347902154eff41a0199769b87"
+        },
+        {
+          "file": "default.ac",
+          "size_bytes": 8388608,
+          "sha256": "6b20c640781adaa279eae10b6632162e39268c784f35474a2300b04672a5ff90"
+        },
+        {
+          "file": "default.ad",
+          "size_bytes": 8388608,
+          "sha256": "14cdc79407792d903facb659f8644e531318de17cdb4d48edd62702b3542acad"
+        },
+        {
+          "file": "default.ae",
+          "size_bytes": 4955952,
+          "sha256": "9fe1318ca822cddd599b52aefad9ac35dcce66644b0940e66f294a6c8dc4d500"
+        }
+      ],
+      "dic_list_sha256": "a615b09282d5409b7ac024977b28a7c59df9143448575ac020fa07b8ddd03fb7",
+      "model_id_list": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "rsc_count": 11,
+      "slot_count": 18,
+      "vpmn_versions": [
+        "0x10016"
+      ],
+      "hw_targets": [
+        "0x10000020"
+      ],
+      "rscs": [
+        {
+          "rsc_file": "AAAAAAI.rsc",
+          "sha256": "24071a22fb1af80b52a0a7df44d9e8bf00db80b8c2c2719ee3b767440830404f",
+          "ai_model_id": "AAAAAAI",
+          "ai_model_id_number": 1,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 0,
+          "slots": {}
+        },
+        {
+          "rsc_file": "AAAAAAQ.rsc",
+          "sha256": "8a22803228443e8c1357d8624cb643dcdc2f8dfabd6ed07bfe61914c64ce5101",
+          "ai_model_id": "AAAAAAQ",
+          "ai_model_id_number": 2,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 0,
+          "slots": {
+            "slot1": 5,
+            "slot2": 6
+          }
+        },
+        {
+          "rsc_file": "AAAAAAY.rsc",
+          "sha256": "e894a3f7ec431aba34087bf74e0d89b07527258ab6d1b552916767540bab71d3",
+          "ai_model_id": "AAAAAAY",
+          "ai_model_id_number": 3,
+          "ai_model_category": 1,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 12,
+            "slot2": 13
+          }
+        },
+        {
+          "rsc_file": "AAAAABA.rsc",
+          "sha256": "24443a41361ae5d75a496978508ec6fcf0435db3037a26a3198778299ffe3b16",
+          "ai_model_id": "AAAAABA",
+          "ai_model_id_number": 4,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 14,
+            "slot2": 15
+          }
+        },
+        {
+          "rsc_file": "AAAAABI.rsc",
+          "sha256": "c25d28392c2ba151b6042a17414761e162969e6ae50c89f455af2e77f19ce29c",
+          "ai_model_id": "AAAAABI",
+          "ai_model_id_number": 5,
+          "ai_model_category": 3,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 7,
+            "slot2": 8
+          }
+        },
+        {
+          "rsc_file": "AAAAABQ.rsc",
+          "sha256": "98aeb237baa97a500328fa3cd8b2b8497deaef2346143b20698db7c2980d488c",
+          "ai_model_id": "AAAAABQ",
+          "ai_model_id_number": 6,
+          "ai_model_category": 4,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 7,
+            "slot2": 8
+          }
+        },
+        {
+          "rsc_file": "AAAAABY.rsc",
+          "sha256": "398be31be0a691f65903a60949673f64d15ad7d503a1782dd357488a21e7e9ff",
+          "ai_model_id": "AAAAABY",
+          "ai_model_id_number": 7,
+          "ai_model_category": 2,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 7,
+            "slot2": 8
+          }
+        },
+        {
+          "rsc_file": "AAAAACA.rsc",
+          "sha256": "33d94bb956767a69aa59542b52f6e324a67aced63c3332ed25cb5cbec0b6d405",
+          "ai_model_id": "AAAAACA",
+          "ai_model_id_number": 8,
+          "ai_model_category": 6,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 9
+          }
+        },
+        {
+          "rsc_file": "AAAAACI.rsc",
+          "sha256": "07aee69538100c35ea385ccfee51b59ce92e60a1c3d890a0570a029b1512fc62",
+          "ai_model_id": "AAAAACI",
+          "ai_model_id_number": 9,
+          "ai_model_category": 7,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot2": 10,
+            "slot3": 16
+          }
+        },
+        {
+          "rsc_file": "AAAAACQ.rsc",
+          "sha256": "1d34860a01075d4e1f237b2405933cd7141eb43e36d2d02c4a888d24e5900430",
+          "ai_model_id": "AAAAACQ",
+          "ai_model_id_number": 10,
+          "ai_model_category": 5,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 11,
+            "slot2": 17
+          }
+        },
+        {
+          "rsc_file": "AAAAACY.rsc",
+          "sha256": "d52fc85d1e6a1dbcf6771b1dda0b2eb25eb049e07b88f481600752b6cfdec06f",
+          "ai_model_id": "AAAAACY",
+          "ai_model_id_number": 11,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 0,
+          "slots": {}
+        }
+      ]
+    },
+    "r5_400": {
+      "container_type": "single_nab",
+      "na_version": 1,
+      "na_revision": 73,
+      "total_bytes": 31406992,
+      "combined_sha256": "bd8572abe9c045da46d5eefe01fa2c250822496d78a4ae111a128e048b5432ee",
+      "part_files": [
+        {
+          "file": "default.nab",
+          "size_bytes": 31406992,
+          "sha256": "bd8572abe9c045da46d5eefe01fa2c250822496d78a4ae111a128e048b5432ee"
+        }
+      ],
+      "dic_list_sha256": null,
+      "model_id_list": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "rsc_count": 9,
+      "slot_count": 15,
+      "vpmn_versions": [
+        "0x1000d",
+        "0x1000f"
+      ],
+      "hw_targets": [
+        "0xd4"
+      ],
+      "rscs": [
+        {
+          "rsc_file": "AAAAAAI.rsc",
+          "sha256": "24071a22fb1af80b52a0a7df44d9e8bf00db80b8c2c2719ee3b767440830404f",
+          "ai_model_id": "AAAAAAI",
+          "ai_model_id_number": 1,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 0,
+          "slots": {}
+        },
+        {
+          "rsc_file": "AAAAAAQ.rsc",
+          "sha256": "8a22803228443e8c1357d8624cb643dcdc2f8dfabd6ed07bfe61914c64ce5101",
+          "ai_model_id": "AAAAAAQ",
+          "ai_model_id_number": 2,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 0,
+          "slots": {
+            "slot1": 5,
+            "slot2": 6
+          }
+        },
+        {
+          "rsc_file": "AAAAAAY.rsc",
+          "sha256": "e894a3f7ec431aba34087bf74e0d89b07527258ab6d1b552916767540bab71d3",
+          "ai_model_id": "AAAAAAY",
+          "ai_model_id_number": 3,
+          "ai_model_category": 1,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 12,
+            "slot2": 13
+          }
+        },
+        {
+          "rsc_file": "AAAAABA.rsc",
+          "sha256": "24443a41361ae5d75a496978508ec6fcf0435db3037a26a3198778299ffe3b16",
+          "ai_model_id": "AAAAABA",
+          "ai_model_id_number": 4,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 14,
+            "slot2": 15
+          }
+        },
+        {
+          "rsc_file": "AAAAABI.rsc",
+          "sha256": "c25d28392c2ba151b6042a17414761e162969e6ae50c89f455af2e77f19ce29c",
+          "ai_model_id": "AAAAABI",
+          "ai_model_id_number": 5,
+          "ai_model_category": 3,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 7,
+            "slot2": 8
+          }
+        },
+        {
+          "rsc_file": "AAAAABQ.rsc",
+          "sha256": "98aeb237baa97a500328fa3cd8b2b8497deaef2346143b20698db7c2980d488c",
+          "ai_model_id": "AAAAABQ",
+          "ai_model_id_number": 6,
+          "ai_model_category": 4,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 7,
+            "slot2": 8
+          }
+        },
+        {
+          "rsc_file": "AAAAABY.rsc",
+          "sha256": "398be31be0a691f65903a60949673f64d15ad7d503a1782dd357488a21e7e9ff",
+          "ai_model_id": "AAAAABY",
+          "ai_model_id_number": 7,
+          "ai_model_category": 2,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 7,
+            "slot2": 8
+          }
+        },
+        {
+          "rsc_file": "AAAAACA.rsc",
+          "sha256": "33d94bb956767a69aa59542b52f6e324a67aced63c3332ed25cb5cbec0b6d405",
+          "ai_model_id": "AAAAACA",
+          "ai_model_id_number": 8,
+          "ai_model_category": 6,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 9
+          }
+        },
+        {
+          "rsc_file": "AAAAACI.rsc",
+          "sha256": "cca794b7f9a75b42549118dbdcc6b898a75dd6905f82507a020379db990d6fb1",
+          "ai_model_id": "AAAAACI",
+          "ai_model_id_number": 9,
+          "ai_model_category": 7,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot2": 10
+          }
+        }
+      ]
+    },
+    "a6700_200": {
+      "container_type": "single_nab",
+      "na_version": 1,
+      "na_revision": 75,
+      "total_bytes": 31331088,
+      "combined_sha256": "1c3d9c7a21c7b80d57397daa53cd6f223a16e1bc9c4332235f4fac6486538271",
+      "part_files": [
+        {
+          "file": "default.nab",
+          "size_bytes": 31331088,
+          "sha256": "1c3d9c7a21c7b80d57397daa53cd6f223a16e1bc9c4332235f4fac6486538271"
+        }
+      ],
+      "dic_list_sha256": null,
+      "model_id_list": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "rsc_count": 10,
+      "slot_count": 15,
+      "vpmn_versions": [
+        "0x1000d",
+        "0x1000f"
+      ],
+      "hw_targets": [
+        "0xd4"
+      ],
+      "rscs": [
+        {
+          "rsc_file": "AAAAAAI.rsc",
+          "sha256": "24071a22fb1af80b52a0a7df44d9e8bf00db80b8c2c2719ee3b767440830404f",
+          "ai_model_id": "AAAAAAI",
+          "ai_model_id_number": 1,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 0,
+          "slots": {}
+        },
+        {
+          "rsc_file": "AAAAAAQ.rsc",
+          "sha256": "8a22803228443e8c1357d8624cb643dcdc2f8dfabd6ed07bfe61914c64ce5101",
+          "ai_model_id": "AAAAAAQ",
+          "ai_model_id_number": 2,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 0,
+          "slots": {
+            "slot1": 5,
+            "slot2": 6
+          }
+        },
+        {
+          "rsc_file": "AAAAAAY.rsc",
+          "sha256": "e894a3f7ec431aba34087bf74e0d89b07527258ab6d1b552916767540bab71d3",
+          "ai_model_id": "AAAAAAY",
+          "ai_model_id_number": 3,
+          "ai_model_category": 1,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 12,
+            "slot2": 13
+          }
+        },
+        {
+          "rsc_file": "AAAAABA.rsc",
+          "sha256": "24443a41361ae5d75a496978508ec6fcf0435db3037a26a3198778299ffe3b16",
+          "ai_model_id": "AAAAABA",
+          "ai_model_id_number": 4,
+          "ai_model_category": 0,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 14,
+            "slot2": 15
+          }
+        },
+        {
+          "rsc_file": "AAAAABI.rsc",
+          "sha256": "c25d28392c2ba151b6042a17414761e162969e6ae50c89f455af2e77f19ce29c",
+          "ai_model_id": "AAAAABI",
+          "ai_model_id_number": 5,
+          "ai_model_category": 3,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 7,
+            "slot2": 8
+          }
+        },
+        {
+          "rsc_file": "AAAAABQ.rsc",
+          "sha256": "98aeb237baa97a500328fa3cd8b2b8497deaef2346143b20698db7c2980d488c",
+          "ai_model_id": "AAAAABQ",
+          "ai_model_id_number": 6,
+          "ai_model_category": 4,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 7,
+            "slot2": 8
+          }
+        },
+        {
+          "rsc_file": "AAAAABY.rsc",
+          "sha256": "398be31be0a691f65903a60949673f64d15ad7d503a1782dd357488a21e7e9ff",
+          "ai_model_id": "AAAAABY",
+          "ai_model_id_number": 7,
+          "ai_model_category": 2,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 7,
+            "slot2": 8
+          }
+        },
+        {
+          "rsc_file": "AAAAACA.rsc",
+          "sha256": "33d94bb956767a69aa59542b52f6e324a67aced63c3332ed25cb5cbec0b6d405",
+          "ai_model_id": "AAAAACA",
+          "ai_model_id_number": 8,
+          "ai_model_category": 6,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 9
+          }
+        },
+        {
+          "rsc_file": "AAAAACI.rsc",
+          "sha256": "cca794b7f9a75b42549118dbdcc6b898a75dd6905f82507a020379db990d6fb1",
+          "ai_model_id": "AAAAACI",
+          "ai_model_id_number": 9,
+          "ai_model_category": 7,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot2": 10
+          }
+        },
+        {
+          "rsc_file": "AAAAACQ.rsc",
+          "sha256": "d35efd3b1509e2d03a7e40a02d8903b0bb5215348056a679a658f373911a500d",
+          "ai_model_id": "AAAAACQ",
+          "ai_model_id_number": 10,
+          "ai_model_category": 5,
+          "ai_model_menu_category": 1,
+          "slots": {
+            "slot1": 11
+          }
+        }
+      ]
+    }
+  },
+  "r6_vs_a7v_slot_comparison": {
+    "shared_byte_identical_slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "shared_differing_slots": [
+      7
+    ],
+    "r6_only_slots": [
+      19,
+      20,
+      21
+    ],
+    "a7v_only_slots": [
+      12,
+      13
+    ]
+  },
+  "r6_102_vpmn_slots": [
+    {
+      "slot_id": 1,
+      "size_bytes": 1420096,
+      "sha256": "ae36fb9927d027b4a753ca1665fdb920b81d5c90951e3881cff8bc7a10be2c65",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "sony_net_NHWC",
+      "layer_count": 131,
+      "op_count": 550,
+      "input_count": 1,
+      "output_count": 2,
+      "input_buffer_bytes": 516096,
+      "output_buffer_bytes": 158592,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            512,
+            336,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_135_out_0",
+          "dims": [
+            64,
+            42,
+            40,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_152_out_0",
+          "dims": [
+            64,
+            42,
+            19,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": []
+    },
+    {
+      "slot_id": 2,
+      "size_bytes": 122880,
+      "sha256": "a0c3d54a9d744a41ef82489b51eed8c6ac310130568c73c4fb90c489f0994a31",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "reid_NHWC",
+      "layer_count": 12,
+      "op_count": 13,
+      "input_count": 1,
+      "output_count": 1,
+      "input_buffer_bytes": 24576,
+      "output_buffer_bytes": 64,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            64,
+            128,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_15_out_0",
+          "dims": [
+            64
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": []
+    },
+    {
+      "slot_id": 3,
+      "size_bytes": 419008,
+      "sha256": "c1bb637a0cc3a49258ca2184604c44aab9ae34af6f25c31c2f78cc8875d6f7f1",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "reid_similarity_64_NHWC",
+      "layer_count": 272,
+      "op_count": 273,
+      "input_count": 16,
+      "output_count": 64,
+      "input_buffer_bytes": 1024,
+      "output_buffer_bytes": 4096,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[1]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[2]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[3]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[4]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[5]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[6]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[7]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[8]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[9]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[10]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[11]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[12]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[13]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[14]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        },
+        {
+          "name": "input[15]",
+          "dims": [
+            64
+          ],
+          "format": "UINT16"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_211_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_243_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_23_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_31_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_39_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_47_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_55_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_63_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_239_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_271_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_19_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_27_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_35_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_43_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_51_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_59_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_215_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_247_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_67_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_71_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_75_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_79_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_83_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_87_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_219_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_251_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_91_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_95_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_99_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_103_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_107_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_111_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_223_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_255_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_115_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_119_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_123_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_127_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_131_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_135_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_227_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_259_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_139_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_143_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_147_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_151_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_155_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_159_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_231_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_263_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_163_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_167_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_171_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_175_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_179_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_183_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_235_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_267_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_187_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_191_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_195_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_199_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_203_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_207_out_0",
+          "dims": [
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": []
+    },
+    {
+      "slot_id": 4,
+      "size_bytes": 2216384,
+      "sha256": "9c2b170aed5e60e5473c2d7f19a3a47de308202ca3c7aa6a9428c356b28454ad",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "tfl107_t58_e70_q58_d53_c0_0830_NHWC",
+      "layer_count": 54,
+      "op_count": 55,
+      "input_count": 1,
+      "output_count": 1,
+      "input_buffer_bytes": 150528,
+      "output_buffer_bytes": 64,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            224,
+            224,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_106_out_0",
+          "dims": [
+            13,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": []
+    },
+    {
+      "slot_id": 5,
+      "size_bytes": 2525120,
+      "sha256": "a83f1d92df239b74b136366c7c58ba49b20ea0361319568cb345cf5f367c3771",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "model_NCHW",
+      "layer_count": 70,
+      "op_count": 74,
+      "input_count": 2,
+      "output_count": 1,
+      "input_buffer_bytes": 230400,
+      "output_buffer_bytes": 57600,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            320,
+            180,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "input[1]",
+          "dims": [
+            320,
+            180,
+            1,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_1_out_0",
+          "dims": [
+            320,
+            180,
+            1,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAAAQ",
+          "id_number": 2,
+          "category": 0
+        }
+      ]
+    },
+    {
+      "slot_id": 6,
+      "size_bytes": 2550464,
+      "sha256": "dea5456e3397112951067aa03ddd4fd9a110f56b48268192b4b77d90f8593196",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "model_NCHW",
+      "layer_count": 70,
+      "op_count": 74,
+      "input_count": 2,
+      "output_count": 1,
+      "input_buffer_bytes": 230400,
+      "output_buffer_bytes": 57600,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            320,
+            180,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "input[1]",
+          "dims": [
+            320,
+            180,
+            1,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_1_out_0",
+          "dims": [
+            320,
+            180,
+            1,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAAAQ",
+          "id_number": 2,
+          "category": 0
+        }
+      ]
+    },
+    {
+      "slot_id": 7,
+      "size_bytes": 1584960,
+      "sha256": "0a06d7f1a8ad83ed376c68b9bba0f3150415b3b492b8a0ca5ca9be6133c8b03a",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "model_NHWC",
+      "layer_count": 54,
+      "op_count": 61,
+      "input_count": 1,
+      "output_count": 4,
+      "input_buffer_bytes": 49152,
+      "output_buffer_bytes": 3264,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            128,
+            128,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_124_out_0",
+          "dims": [
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_126_out_0",
+          "dims": [
+            32,
+            32,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "output[2]",
+          "dims": [
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_125_out_0",
+          "dims": [
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAABI",
+          "id_number": 5,
+          "category": 3
+        },
+        {
+          "model_id": "AAAAABQ",
+          "id_number": 6,
+          "category": 4
+        },
+        {
+          "model_id": "AAAAABY",
+          "id_number": 7,
+          "category": 2
+        }
+      ]
+    },
+    {
+      "slot_id": 8,
+      "size_bytes": 3716608,
+      "sha256": "35c4ea1afde050947bd6bcfe117b7666bbbce4192f1bbfce642a17289f6c06a8",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "dummy_network_name",
+      "layer_count": 68,
+      "op_count": 83,
+      "input_count": 1,
+      "output_count": 21,
+      "input_buffer_bytes": 307200,
+      "output_buffer_bytes": 128768,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            320,
+            320,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output[0]",
+          "dims": [
+            1,
+            1,
+            6,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_31_out_00",
+          "dims": [
+            40,
+            40,
+            30,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_47_out_00",
+          "dims": [
+            20,
+            20,
+            30,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_63_out_00",
+          "dims": [
+            10,
+            10,
+            30,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_79_out_00",
+          "dims": [
+            5,
+            5,
+            30,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_105_out_0",
+          "dims": [
+            3,
+            3,
+            30,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_98_out_00",
+          "dims": [
+            1,
+            1,
+            30,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "output[7]",
+          "dims": [
+            1,
+            1,
+            6,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_35_out_00",
+          "dims": [
+            40,
+            40,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_51_out_00",
+          "dims": [
+            20,
+            20,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_67_out_00",
+          "dims": [
+            10,
+            10,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_83_out_00",
+          "dims": [
+            5,
+            5,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_109_out_0",
+          "dims": [
+            3,
+            3,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_102_out_0",
+          "dims": [
+            1,
+            1,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "output[14]",
+          "dims": [
+            1,
+            1,
+            6,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_110_out_0",
+          "dims": [
+            6,
+            40,
+            40,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_111_out_0",
+          "dims": [
+            6,
+            20,
+            20,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_112_out_0",
+          "dims": [
+            6,
+            10,
+            10,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_113_out_0",
+          "dims": [
+            6,
+            5,
+            5,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_114_out_0",
+          "dims": [
+            6,
+            3,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_99_out_00",
+          "dims": [
+            1,
+            1,
+            6,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAABI",
+          "id_number": 5,
+          "category": 3
+        },
+        {
+          "model_id": "AAAAABQ",
+          "id_number": 6,
+          "category": 4
+        },
+        {
+          "model_id": "AAAAABY",
+          "id_number": 7,
+          "category": 2
+        }
+      ]
+    },
+    {
+      "slot_id": 9,
+      "size_bytes": 3883200,
+      "sha256": "96ddb1ed817f20b47a2753c9710e09af5e4096131c4fe38c52097e82f4092183",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "dummy_network_name",
+      "layer_count": 75,
+      "op_count": 96,
+      "input_count": 1,
+      "output_count": 21,
+      "input_buffer_bytes": 307200,
+      "output_buffer_bytes": 614976,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            320,
+            320,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_22_out_00",
+          "dims": [
+            80,
+            80,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_38_out_00",
+          "dims": [
+            40,
+            40,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_54_out_00",
+          "dims": [
+            20,
+            20,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_70_out_00",
+          "dims": [
+            10,
+            10,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_86_out_00",
+          "dims": [
+            5,
+            5,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_112_out_0",
+          "dims": [
+            3,
+            3,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_105_out_0",
+          "dims": [
+            1,
+            1,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_26_out_00",
+          "dims": [
+            80,
+            80,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_42_out_00",
+          "dims": [
+            40,
+            40,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_58_out_00",
+          "dims": [
+            20,
+            20,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_74_out_00",
+          "dims": [
+            10,
+            10,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_90_out_00",
+          "dims": [
+            5,
+            5,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_116_out_0",
+          "dims": [
+            3,
+            3,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_109_out_0",
+          "dims": [
+            1,
+            1,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_117_out_0",
+          "dims": [
+            6,
+            80,
+            80,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_118_out_0",
+          "dims": [
+            6,
+            40,
+            40,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_119_out_0",
+          "dims": [
+            6,
+            20,
+            20,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_120_out_0",
+          "dims": [
+            6,
+            10,
+            10,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_121_out_0",
+          "dims": [
+            6,
+            5,
+            5,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_122_out_0",
+          "dims": [
+            6,
+            3,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_106_out_0",
+          "dims": [
+            1,
+            1,
+            6,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAACA",
+          "id_number": 8,
+          "category": 6
+        }
+      ]
+    },
+    {
+      "slot_id": 10,
+      "size_bytes": 3756224,
+      "sha256": "b3e2b37ef27579c2d4f9d6622405780bf4156b6b294dd40579badf08a7a9c72d",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "dummy_network_name",
+      "layer_count": 75,
+      "op_count": 96,
+      "input_count": 1,
+      "output_count": 21,
+      "input_buffer_bytes": 307200,
+      "output_buffer_bytes": 410240,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            320,
+            320,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_22_out_00",
+          "dims": [
+            80,
+            80,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_38_out_00",
+          "dims": [
+            40,
+            40,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_54_out_00",
+          "dims": [
+            20,
+            20,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_70_out_00",
+          "dims": [
+            10,
+            10,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_86_out_00",
+          "dims": [
+            5,
+            5,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_112_out_0",
+          "dims": [
+            3,
+            3,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_105_out_0",
+          "dims": [
+            1,
+            1,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_26_out_00",
+          "dims": [
+            80,
+            80,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_42_out_00",
+          "dims": [
+            40,
+            40,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_58_out_00",
+          "dims": [
+            20,
+            20,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_74_out_00",
+          "dims": [
+            10,
+            10,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_90_out_00",
+          "dims": [
+            5,
+            5,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_116_out_0",
+          "dims": [
+            3,
+            3,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_109_out_0",
+          "dims": [
+            1,
+            1,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_117_out_0",
+          "dims": [
+            6,
+            80,
+            80,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_118_out_0",
+          "dims": [
+            6,
+            40,
+            40,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_119_out_0",
+          "dims": [
+            6,
+            20,
+            20,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_120_out_0",
+          "dims": [
+            6,
+            10,
+            10,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_121_out_0",
+          "dims": [
+            6,
+            5,
+            5,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_122_out_0",
+          "dims": [
+            6,
+            3,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_106_out_0",
+          "dims": [
+            1,
+            1,
+            6,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAACI",
+          "id_number": 9,
+          "category": 7
+        }
+      ]
+    },
+    {
+      "slot_id": 11,
+      "size_bytes": 3808768,
+      "sha256": "7e39b534ed21b1af6d8dadb86504ddb3e0455a1876019724ac8a517730a2e324",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "dummy_network_name",
+      "layer_count": 75,
+      "op_count": 96,
+      "input_count": 1,
+      "output_count": 21,
+      "input_buffer_bytes": 307200,
+      "output_buffer_bytes": 614976,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            320,
+            320,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_22_out_00",
+          "dims": [
+            80,
+            80,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_38_out_00",
+          "dims": [
+            40,
+            40,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_54_out_00",
+          "dims": [
+            20,
+            20,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_70_out_00",
+          "dims": [
+            10,
+            10,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_86_out_00",
+          "dims": [
+            5,
+            5,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_112_out_0",
+          "dims": [
+            3,
+            3,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_105_out_0",
+          "dims": [
+            1,
+            1,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_26_out_00",
+          "dims": [
+            80,
+            80,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_42_out_00",
+          "dims": [
+            40,
+            40,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_58_out_00",
+          "dims": [
+            20,
+            20,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_74_out_00",
+          "dims": [
+            10,
+            10,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_90_out_00",
+          "dims": [
+            5,
+            5,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_116_out_0",
+          "dims": [
+            3,
+            3,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_109_out_0",
+          "dims": [
+            1,
+            1,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_117_out_0",
+          "dims": [
+            6,
+            80,
+            80,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_118_out_0",
+          "dims": [
+            6,
+            40,
+            40,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_119_out_0",
+          "dims": [
+            6,
+            20,
+            20,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_120_out_0",
+          "dims": [
+            6,
+            10,
+            10,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_121_out_0",
+          "dims": [
+            6,
+            5,
+            5,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_122_out_0",
+          "dims": [
+            6,
+            3,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_106_out_0",
+          "dims": [
+            1,
+            1,
+            6,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAACQ",
+          "id_number": 10,
+          "category": 5
+        }
+      ]
+    },
+    {
+      "slot_id": 14,
+      "size_bytes": 115200,
+      "sha256": "f499d21deac41b133f756852416d1a2e6d714178a2f6137a2fba0b6256ffad43",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "model_NHWC",
+      "layer_count": 11,
+      "op_count": 12,
+      "input_count": 1,
+      "output_count": 1,
+      "input_buffer_bytes": 6144,
+      "output_buffer_bytes": 64,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            32,
+            64,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_15_out_0",
+          "dims": [
+            64
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAABA",
+          "id_number": 4,
+          "category": 0
+        }
+      ]
+    },
+    {
+      "slot_id": 15,
+      "size_bytes": 1320256,
+      "sha256": "efb09ab2781b801997efd3e8eb0612e064c65fc1409264b5651b0599f12a7f75",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "model_NHWC",
+      "layer_count": 61,
+      "op_count": 62,
+      "input_count": 1,
+      "output_count": 1,
+      "input_buffer_bytes": 12288,
+      "output_buffer_bytes": 512,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            64,
+            64,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_30000_out_0",
+          "dims": [
+            512,
+            1
+          ],
+          "format": "UINT16"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAABA",
+          "id_number": 4,
+          "category": 0
+        }
+      ]
+    },
+    {
+      "slot_id": 16,
+      "size_bytes": 3717568,
+      "sha256": "9bc5621c1cb384680c5a3dad2a2f20e6fd96c7bcff9e37dd209f4ad3f7a20428",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "dummy_network_name",
+      "layer_count": 75,
+      "op_count": 96,
+      "input_count": 1,
+      "output_count": 21,
+      "input_buffer_bytes": 307200,
+      "output_buffer_bytes": 410240,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            320,
+            320,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_22_out_00",
+          "dims": [
+            80,
+            80,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_38_out_00",
+          "dims": [
+            40,
+            40,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_54_out_00",
+          "dims": [
+            20,
+            20,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_70_out_00",
+          "dims": [
+            10,
+            10,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_86_out_00",
+          "dims": [
+            5,
+            5,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_112_out_0",
+          "dims": [
+            3,
+            3,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_105_out_0",
+          "dims": [
+            1,
+            1,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_26_out_00",
+          "dims": [
+            80,
+            80,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_42_out_00",
+          "dims": [
+            40,
+            40,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_58_out_00",
+          "dims": [
+            20,
+            20,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_74_out_00",
+          "dims": [
+            10,
+            10,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_90_out_00",
+          "dims": [
+            5,
+            5,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_116_out_0",
+          "dims": [
+            3,
+            3,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_109_out_0",
+          "dims": [
+            1,
+            1,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_117_out_0",
+          "dims": [
+            6,
+            80,
+            80,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_118_out_0",
+          "dims": [
+            6,
+            40,
+            40,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_119_out_0",
+          "dims": [
+            6,
+            20,
+            20,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_120_out_0",
+          "dims": [
+            6,
+            10,
+            10,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_121_out_0",
+          "dims": [
+            6,
+            5,
+            5,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_122_out_0",
+          "dims": [
+            6,
+            3,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_106_out_0",
+          "dims": [
+            1,
+            1,
+            6,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAACI",
+          "id_number": 9,
+          "category": 7
+        }
+      ]
+    },
+    {
+      "slot_id": 17,
+      "size_bytes": 3777024,
+      "sha256": "bfbca500827f4f83b162a32f94f4e3083d1e308d017f42eaf5cc2305b45100ee",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "dummy_network_name",
+      "layer_count": 75,
+      "op_count": 96,
+      "input_count": 1,
+      "output_count": 21,
+      "input_buffer_bytes": 307200,
+      "output_buffer_bytes": 614976,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            320,
+            320,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_22_out_00",
+          "dims": [
+            80,
+            80,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_38_out_00",
+          "dims": [
+            40,
+            40,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_54_out_00",
+          "dims": [
+            20,
+            20,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_70_out_00",
+          "dims": [
+            10,
+            10,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_86_out_00",
+          "dims": [
+            5,
+            5,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_112_out_0",
+          "dims": [
+            3,
+            3,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_105_out_0",
+          "dims": [
+            1,
+            1,
+            42,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_26_out_00",
+          "dims": [
+            80,
+            80,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_42_out_00",
+          "dims": [
+            40,
+            40,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_58_out_00",
+          "dims": [
+            20,
+            20,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_74_out_00",
+          "dims": [
+            10,
+            10,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_90_out_00",
+          "dims": [
+            5,
+            5,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_116_out_0",
+          "dims": [
+            3,
+            3,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_109_out_0",
+          "dims": [
+            1,
+            1,
+            24,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_117_out_0",
+          "dims": [
+            6,
+            80,
+            80,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_118_out_0",
+          "dims": [
+            6,
+            40,
+            40,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_119_out_0",
+          "dims": [
+            6,
+            20,
+            20,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_120_out_0",
+          "dims": [
+            6,
+            10,
+            10,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_121_out_0",
+          "dims": [
+            6,
+            5,
+            5,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_122_out_0",
+          "dims": [
+            6,
+            3,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_106_out_0",
+          "dims": [
+            1,
+            1,
+            6,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAACQ",
+          "id_number": 10,
+          "category": 5
+        }
+      ]
+    },
+    {
+      "slot_id": 18,
+      "size_bytes": 989376,
+      "sha256": "da1f48abe399bd8520255b499c27f9a8ec92e7fede7e22f28a7511c5bb59e12e",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "out_q_d35_250313_i8_convert_NHWC",
+      "layer_count": 234,
+      "op_count": 237,
+      "input_count": 1,
+      "output_count": 3,
+      "input_buffer_bytes": 16384,
+      "output_buffer_bytes": 1344,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            64,
+            64,
+            4,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_252_out_0",
+          "dims": [
+            32,
+            32,
+            1,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_271_out_0",
+          "dims": [
+            16,
+            16,
+            1,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_290_out_0",
+          "dims": [
+            8,
+            8,
+            1,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": []
+    },
+    {
+      "slot_id": 19,
+      "size_bytes": 1763392,
+      "sha256": "e8d6b823c12b914db10289b9db8fcd9b7a7e7382fd6902f01474a8f35f89d121",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "model_NHWC",
+      "layer_count": 69,
+      "op_count": 70,
+      "input_count": 1,
+      "output_count": 12,
+      "input_buffer_bytes": 359424,
+      "output_buffer_bytes": 226880,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            416,
+            288,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_146_out_0",
+          "dims": [
+            52,
+            36,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_151_out_0",
+          "dims": [
+            52,
+            36,
+            1,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_149_out_0",
+          "dims": [
+            52,
+            36,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_154_out_0",
+          "dims": [
+            52,
+            36,
+            36,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_147_out_0",
+          "dims": [
+            52,
+            36,
+            2,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_144_out_0",
+          "dims": [
+            52,
+            36,
+            36,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_148_out_0",
+          "dims": [
+            52,
+            36,
+            1,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_143_out_0",
+          "dims": [
+            52,
+            36,
+            2,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_152_out_0",
+          "dims": [
+            52,
+            36,
+            2,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_150_out_0",
+          "dims": [
+            52,
+            36,
+            2,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_153_out_0",
+          "dims": [
+            52,
+            36,
+            2,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_145_out_0",
+          "dims": [
+            52,
+            36,
+            1,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAAAY",
+          "id_number": 3,
+          "category": 1
+        }
+      ]
+    },
+    {
+      "slot_id": 20,
+      "size_bytes": 1763392,
+      "sha256": "6f56dd90eb64b5710a2aa68c96ef0eab25e852258716d63631f9e55ee2b47578",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "model_NHWC",
+      "layer_count": 69,
+      "op_count": 70,
+      "input_count": 1,
+      "output_count": 12,
+      "input_buffer_bytes": 359424,
+      "output_buffer_bytes": 226880,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            288,
+            416,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_146_out_0",
+          "dims": [
+            36,
+            52,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_151_out_0",
+          "dims": [
+            36,
+            52,
+            1,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_149_out_0",
+          "dims": [
+            36,
+            52,
+            18,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_154_out_0",
+          "dims": [
+            36,
+            52,
+            36,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_147_out_0",
+          "dims": [
+            36,
+            52,
+            2,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_144_out_0",
+          "dims": [
+            36,
+            52,
+            36,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_148_out_0",
+          "dims": [
+            36,
+            52,
+            1,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_143_out_0",
+          "dims": [
+            36,
+            52,
+            2,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_152_out_0",
+          "dims": [
+            36,
+            52,
+            2,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_150_out_0",
+          "dims": [
+            36,
+            52,
+            2,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_153_out_0",
+          "dims": [
+            36,
+            52,
+            2,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_145_out_0",
+          "dims": [
+            36,
+            52,
+            1,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAAAY",
+          "id_number": 3,
+          "category": 1
+        }
+      ]
+    },
+    {
+      "slot_id": 21,
+      "size_bytes": 838592,
+      "sha256": "36c0863341609f99521db4dac06d96c26bb74f5ed69caee14157d314abbdcc76",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "new_conv_stride2_v4_f16_class3_w25_acity_NHWC",
+      "layer_count": 527,
+      "op_count": 528,
+      "input_count": 2,
+      "output_count": 2,
+      "input_buffer_bytes": 6528,
+      "output_buffer_bytes": 192,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            65,
+            25,
+            1,
+            1
+          ],
+          "format": "FP16"
+        },
+        {
+          "name": "input[1]",
+          "dims": [
+            65,
+            25,
+            1,
+            1
+          ],
+          "format": "FP16"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_3_out_0",
+          "dims": [
+            25,
+            1
+          ],
+          "format": "FP16"
+        },
+        {
+          "name": "uid_2_out_0",
+          "dims": [
+            75,
+            1
+          ],
+          "format": "UINT16"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAADA",
+          "id_number": 12,
+          "category": 0
+        }
+      ]
+    }
+  ],
+  "a7v_200_replaced_or_differing_slots": [
+    {
+      "slot_id": 7,
+      "size_bytes": 1740864,
+      "sha256": "d697ef3ca1a91bba632a47e67622e76dba456e8d22c74853f22616e9e172ec3a",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "model_NHWC",
+      "layer_count": 42,
+      "op_count": 49,
+      "input_count": 1,
+      "output_count": 4,
+      "input_buffer_bytes": 49152,
+      "output_buffer_bytes": 3264,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            128,
+            128,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_95_out_0",
+          "dims": [
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_93_out_0",
+          "dims": [
+            32,
+            32,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "output[2]",
+          "dims": [
+            3,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_94_out_0",
+          "dims": [
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAABI",
+          "id_number": 5,
+          "category": 3
+        },
+        {
+          "model_id": "AAAAABQ",
+          "id_number": 6,
+          "category": 4
+        },
+        {
+          "model_id": "AAAAABY",
+          "id_number": 7,
+          "category": 2
+        }
+      ]
+    },
+    {
+      "slot_id": 12,
+      "size_bytes": 1214720,
+      "sha256": "573e426f95cb53ddec7d3de1ceb369b1815b44eb9a870fc35fd74403c795d13f",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "model_NHWC",
+      "layer_count": 135,
+      "op_count": 161,
+      "input_count": 1,
+      "output_count": 2,
+      "input_buffer_bytes": 359424,
+      "output_buffer_bytes": 110464,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            416,
+            288,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_135_out_0",
+          "dims": [
+            52,
+            36,
+            40,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_152_out_0",
+          "dims": [
+            52,
+            36,
+            19,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAAAY",
+          "id_number": 3,
+          "category": 1
+        }
+      ]
+    },
+    {
+      "slot_id": 13,
+      "size_bytes": 1214720,
+      "sha256": "dc7c7f0b38b929983823e2324718707787fc5e4957a99c16418703f0bca49e67",
+      "vpmn_version": "0x10016",
+      "hw_target": "0x10000020",
+      "network_name": "model_NHWC",
+      "layer_count": 135,
+      "op_count": 161,
+      "input_count": 1,
+      "output_count": 2,
+      "input_buffer_bytes": 359424,
+      "output_buffer_bytes": 110464,
+      "inputs": [
+        {
+          "name": "input[0]",
+          "dims": [
+            288,
+            416,
+            3,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "uid_135_out_0",
+          "dims": [
+            36,
+            52,
+            40,
+            1
+          ],
+          "format": "UINT8"
+        },
+        {
+          "name": "uid_152_out_0",
+          "dims": [
+            36,
+            52,
+            19,
+            1
+          ],
+          "format": "UINT8"
+        }
+      ],
+      "rsc_refs": [
+        {
+          "model_id": "AAAAAAY",
+          "id_number": 3,
+          "category": 1
+        }
+      ]
+    }
+  ],
+  "cpapp_npu_task_refs": {
+    "r6_102": {
+      "CnnLse_refs": 15,
+      "DnnBigDf_refs": 9,
+      "CalcBigDf_refs": 1,
+      "SemaSeg_refs": 8,
+      "ScnRecog_refs": 5,
+      "PoseReid_refs": 3
+    },
+    "a7v_200": {
+      "CnnLse_refs": 15,
+      "DnnBigDf_refs": 0,
+      "CalcBigDf_refs": 1,
+      "SemaSeg_refs": 8,
+      "ScnRecog_refs": 5,
+      "PoseReid_refs": 3
+    },
+    "r5_400": {
+      "CnnLse_refs": 0,
+      "DnnBigDf_refs": 0,
+      "CalcBigDf_refs": 1,
+      "SemaSeg_refs": 13,
+      "ScnRecog_refs": 4,
+      "PoseReid_refs": 6
+    }
+  },
+  "emmc_storage_layout": {
+    "r6_102": {
+      "sha256": "6f27ee58dbdff4e73570980ac1185e9faf108e9efbdbf3f5aa4d52fed1c6cea1",
+      "active_partitions": 24,
+      "total_bytes": 3818913792,
+      "total_gib": 3.557,
+      "partitions": [
+        {
+          "device": "/dev/nflasha1",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 52428800,
+          "size_mib": 50.0
+        },
+        {
+          "device": "/dev/nflasha2",
+          "mountpoint": "/setting",
+          "fstype": "vfat",
+          "size_bytes": 36700160,
+          "size_mib": 35.0
+        },
+        {
+          "device": "/dev/nflasha3",
+          "mountpoint": "/system",
+          "fstype": "vfat",
+          "size_bytes": 157286400,
+          "size_mib": 150.0
+        },
+        {
+          "device": "/dev/nflasha4",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 52428800,
+          "size_mib": 50.0
+        },
+        {
+          "device": "/dev/nflasha5",
+          "mountpoint": "/wbi",
+          "fstype": "wbi",
+          "size_bytes": 314572800,
+          "size_mib": 300.0
+        },
+        {
+          "device": "/dev/nflasha6",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 26214400,
+          "size_mib": 25.0
+        },
+        {
+          "device": "/dev/nflasha7",
+          "mountpoint": "/rootfs",
+          "fstype": "raw",
+          "size_bytes": 16777216,
+          "size_mib": 16.0
+        },
+        {
+          "device": "/dev/nflasha8",
+          "mountpoint": "/cp",
+          "fstype": "vfat",
+          "size_bytes": 67108864,
+          "size_mib": 64.0
+        },
+        {
+          "device": "/dev/nflasha9",
+          "mountpoint": "/sec",
+          "fstype": "vfat",
+          "size_bytes": 8388608,
+          "size_mib": 8.0
+        },
+        {
+          "device": "/dev/nflasha10",
+          "mountpoint": "/tmp",
+          "fstype": "vfat",
+          "size_bytes": 104857600,
+          "size_mib": 100.0
+        },
+        {
+          "device": "/dev/nflasha11",
+          "mountpoint": "/log",
+          "fstype": "vfat",
+          "size_bytes": 314572800,
+          "size_mib": 300.0
+        },
+        {
+          "device": "/dev/nflasha12",
+          "mountpoint": "/cert",
+          "fstype": "vfat",
+          "size_bytes": 20971520,
+          "size_mib": 20.0
+        },
+        {
+          "device": "/dev/nflasha13",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 4194304,
+          "size_mib": 4.0
+        },
+        {
+          "device": "/dev/nflasha15",
+          "mountpoint": "/usr",
+          "fstype": "raw",
+          "size_bytes": 1048576000,
+          "size_mib": 1000.0
+        },
+        {
+          "device": "/dev/nflasha16",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 356515840,
+          "size_mib": 340.0
+        },
+        {
+          "device": "/dev/nflasha17",
+          "mountpoint": "/usr/data/screen_reader_ext",
+          "fstype": "vfat",
+          "size_bytes": 314572800,
+          "size_mib": 300.0
+        },
+        {
+          "device": "/dev/nflasha18",
+          "mountpoint": "/lens",
+          "fstype": "vfat",
+          "size_bytes": 20971520,
+          "size_mib": 20.0
+        },
+        {
+          "device": "/dev/nflasha20",
+          "mountpoint": "/usr/data/lut",
+          "fstype": "vfat",
+          "size_bytes": 104857600,
+          "size_mib": 100.0
+        },
+        {
+          "device": "/dev/nflasha21",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 20971520,
+          "size_mib": 20.0
+        },
+        {
+          "device": "/dev/nflasha22",
+          "mountpoint": "/usr/data/ai_dict/usr",
+          "fstype": "vfat",
+          "size_bytes": 268435456,
+          "size_mib": 256.0
+        },
+        {
+          "device": "/dev/nflasha23",
+          "mountpoint": "/PMBP",
+          "fstype": "prfile",
+          "size_bytes": 67108864,
+          "size_mib": 64.0
+        },
+        {
+          "device": "/dev/nflasha24",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 230686720,
+          "size_mib": 220.0
+        },
+        {
+          "device": "/dev/nflasha28",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 104857600,
+          "size_mib": 100.0
+        },
+        {
+          "device": "/dev/nflasha29",
+          "mountpoint": "none",
+          "fstype": "raw",
+          "size_bytes": 104857600,
+          "size_mib": 100.0
+        }
+      ]
+    },
+    "a7v_200": {
+      "sha256": "a7f95126f71dd1b66ec39fe48ffbc4f6ad6f6e799b8fe13dd4a24e9e54c75e48",
+      "active_partitions": 24,
+      "total_bytes": 3818913792,
+      "total_gib": 3.557,
+      "partitions": [
+        {
+          "device": "/dev/nflasha1",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 52428800,
+          "size_mib": 50.0
+        },
+        {
+          "device": "/dev/nflasha2",
+          "mountpoint": "/setting",
+          "fstype": "vfat",
+          "size_bytes": 36700160,
+          "size_mib": 35.0
+        },
+        {
+          "device": "/dev/nflasha3",
+          "mountpoint": "/system",
+          "fstype": "vfat",
+          "size_bytes": 157286400,
+          "size_mib": 150.0
+        },
+        {
+          "device": "/dev/nflasha4",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 52428800,
+          "size_mib": 50.0
+        },
+        {
+          "device": "/dev/nflasha5",
+          "mountpoint": "/wbi",
+          "fstype": "wbi",
+          "size_bytes": 314572800,
+          "size_mib": 300.0
+        },
+        {
+          "device": "/dev/nflasha6",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 26214400,
+          "size_mib": 25.0
+        },
+        {
+          "device": "/dev/nflasha7",
+          "mountpoint": "/rootfs",
+          "fstype": "raw",
+          "size_bytes": 16777216,
+          "size_mib": 16.0
+        },
+        {
+          "device": "/dev/nflasha8",
+          "mountpoint": "/cp",
+          "fstype": "vfat",
+          "size_bytes": 67108864,
+          "size_mib": 64.0
+        },
+        {
+          "device": "/dev/nflasha9",
+          "mountpoint": "/sec",
+          "fstype": "vfat",
+          "size_bytes": 8388608,
+          "size_mib": 8.0
+        },
+        {
+          "device": "/dev/nflasha10",
+          "mountpoint": "/tmp",
+          "fstype": "vfat",
+          "size_bytes": 104857600,
+          "size_mib": 100.0
+        },
+        {
+          "device": "/dev/nflasha11",
+          "mountpoint": "/log",
+          "fstype": "vfat",
+          "size_bytes": 314572800,
+          "size_mib": 300.0
+        },
+        {
+          "device": "/dev/nflasha12",
+          "mountpoint": "/cert",
+          "fstype": "vfat",
+          "size_bytes": 20971520,
+          "size_mib": 20.0
+        },
+        {
+          "device": "/dev/nflasha13",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 4194304,
+          "size_mib": 4.0
+        },
+        {
+          "device": "/dev/nflasha15",
+          "mountpoint": "/usr",
+          "fstype": "raw",
+          "size_bytes": 1048576000,
+          "size_mib": 1000.0
+        },
+        {
+          "device": "/dev/nflasha16",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 356515840,
+          "size_mib": 340.0
+        },
+        {
+          "device": "/dev/nflasha17",
+          "mountpoint": "/usr/data/screen_reader_ext",
+          "fstype": "vfat",
+          "size_bytes": 314572800,
+          "size_mib": 300.0
+        },
+        {
+          "device": "/dev/nflasha18",
+          "mountpoint": "/lens",
+          "fstype": "vfat",
+          "size_bytes": 20971520,
+          "size_mib": 20.0
+        },
+        {
+          "device": "/dev/nflasha20",
+          "mountpoint": "/usr/data/lut",
+          "fstype": "vfat",
+          "size_bytes": 104857600,
+          "size_mib": 100.0
+        },
+        {
+          "device": "/dev/nflasha21",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 20971520,
+          "size_mib": 20.0
+        },
+        {
+          "device": "/dev/nflasha22",
+          "mountpoint": "/usr/data/ai_dict/usr",
+          "fstype": "vfat",
+          "size_bytes": 268435456,
+          "size_mib": 256.0
+        },
+        {
+          "device": "/dev/nflasha23",
+          "mountpoint": "/PMBP",
+          "fstype": "prfile",
+          "size_bytes": 67108864,
+          "size_mib": 64.0
+        },
+        {
+          "device": "/dev/nflasha24",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 230686720,
+          "size_mib": 220.0
+        },
+        {
+          "device": "/dev/nflasha28",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 104857600,
+          "size_mib": 100.0
+        },
+        {
+          "device": "/dev/nflasha29",
+          "mountpoint": "none",
+          "fstype": "raw",
+          "size_bytes": 104857600,
+          "size_mib": 100.0
+        }
+      ]
+    },
+    "r5_400": {
+      "sha256": "0ca833d35b80949f17585b37b8db1e35e767ea9f0dcd03c8c1ef747249750a30",
+      "active_partitions": 17,
+      "total_bytes": 1864302592,
+      "total_gib": 1.736,
+      "partitions": [
+        {
+          "device": "/dev/nflasha1",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 25100288,
+          "size_mib": 23.94
+        },
+        {
+          "device": "/dev/nflasha2",
+          "mountpoint": "/setting",
+          "fstype": "vfat",
+          "size_bytes": 20971520,
+          "size_mib": 20.0
+        },
+        {
+          "device": "/dev/nflasha3",
+          "mountpoint": "/system",
+          "fstype": "vfat",
+          "size_bytes": 78643200,
+          "size_mib": 75.0
+        },
+        {
+          "device": "/dev/nflasha4",
+          "mountpoint": "none",
+          "fstype": "raw",
+          "size_bytes": 12582912,
+          "size_mib": 12.0
+        },
+        {
+          "device": "/dev/nflasha5",
+          "mountpoint": "/wbi",
+          "fstype": "wbi",
+          "size_bytes": 314572800,
+          "size_mib": 300.0
+        },
+        {
+          "device": "/dev/nflasha6",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 26214400,
+          "size_mib": 25.0
+        },
+        {
+          "device": "/dev/nflasha7",
+          "mountpoint": "/rootfs",
+          "fstype": "raw",
+          "size_bytes": 16777216,
+          "size_mib": 16.0
+        },
+        {
+          "device": "/dev/nflasha8",
+          "mountpoint": "/cp",
+          "fstype": "vfat",
+          "size_bytes": 67108864,
+          "size_mib": 64.0
+        },
+        {
+          "device": "/dev/nflasha10",
+          "mountpoint": "/tmp",
+          "fstype": "vfat",
+          "size_bytes": 12582912,
+          "size_mib": 12.0
+        },
+        {
+          "device": "/dev/nflasha11",
+          "mountpoint": "/log",
+          "fstype": "vfat",
+          "size_bytes": 314572800,
+          "size_mib": 300.0
+        },
+        {
+          "device": "/dev/nflasha12",
+          "mountpoint": "/cert",
+          "fstype": "vfat",
+          "size_bytes": 41943040,
+          "size_mib": 40.0
+        },
+        {
+          "device": "/dev/nflasha13",
+          "mountpoint": "none",
+          "fstype": "vfat",
+          "size_bytes": 4194304,
+          "size_mib": 4.0
+        },
+        {
+          "device": "/dev/nflasha15",
+          "mountpoint": "/usr",
+          "fstype": "raw",
+          "size_bytes": 749731840,
+          "size_mib": 715.0
+        },
+        {
+          "device": "/dev/nflasha18",
+          "mountpoint": "/lens",
+          "fstype": "vfat",
+          "size_bytes": 20971520,
+          "size_mib": 20.0
+        },
+        {
+          "device": "/dev/nflasha22",
+          "mountpoint": "/usr/data/ai_dict/usr",
+          "fstype": "vfat",
+          "size_bytes": 68157440,
+          "size_mib": 65.0
+        },
+        {
+          "device": "/dev/nflasha23",
+          "mountpoint": "/PMBP",
+          "fstype": "prfile",
+          "size_bytes": 67108864,
+          "size_mib": 64.0
+        },
+        {
+          "device": "/dev/nflasha30",
+          "mountpoint": "/usr/data/lut",
+          "fstype": "vfat",
+          "size_bytes": 23068672,
+          "size_mib": 22.0
+        }
+      ]
+    }
+  },
+  "runtime_tested": false
+}
