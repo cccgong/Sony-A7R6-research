@@ -1,0 +1,721 @@
+{
+  "date": "2026-12-30",
+  "environment": {
+    "python": "3.14.2",
+    "pyelftools": "0.33",
+    "capstone": "5.0.9",
+    "pycryptodomex": "3.24.1"
+  },
+  "components": {
+    "r6_102": {
+      "appFw.so": {
+        "file": "appFw.so",
+        "size_bytes": 118559704,
+        "sha256": "802ea07f87f1f9e00b64f151bb51a0684631e56e9499277f01f9fde1d61efdf8"
+      },
+      "av-cam.bin": {
+        "file": "av-cam.bin",
+        "size_bytes": 15368224,
+        "sha256": "09b6f318e77ef0662902a1c2d6f0759c9c15730e913f5bf6ae62f92cf389318b"
+      },
+      "cpapp-b.bin": {
+        "file": "cpapp-b.bin",
+        "size_bytes": 19746528,
+        "sha256": "f1dc9fc587584dd8c0785dddfab80941508ac992beb034465dfad86a19bd1ef0"
+      },
+      "lensfile.bin": {
+        "file": "lensfile.bin",
+        "size_bytes": 262592,
+        "sha256": "49a08398bd47b917bc54497f247ef19fcb77df593610aea15e4ae0c466e24824"
+      }
+    },
+    "a7v_200": {
+      "appFw.so": {
+        "file": "appFw.so",
+        "size_bytes": 118539240,
+        "sha256": "23ab675f1551f19d17cbe54dff0cbf28ffeaef7e765585f4093d36cdada33472"
+      },
+      "av-cam.bin": {
+        "file": "av-cam.bin",
+        "size_bytes": 15298360,
+        "sha256": "7804dc93e67d8ff6e51391ce0a6db86a48189c760aa567ffebb7e0a7d7ed92a9"
+      },
+      "cpapp-b.bin": {
+        "file": "cpapp-b.bin",
+        "size_bytes": 19292760,
+        "sha256": "c9d3a351f761ca1e99f8b2262a96eec61fe2635ac9fd0bee499417f84f92ac99"
+      },
+      "lensfile.bin": {
+        "file": "lensfile.bin",
+        "size_bytes": 262592,
+        "sha256": "49a08398bd47b917bc54497f247ef19fcb77df593610aea15e4ae0c466e24824"
+      }
+    },
+    "r5_400": {
+      "appFw.so": {
+        "file": "appFw.so",
+        "size_bytes": 97368304,
+        "sha256": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7"
+      },
+      "av-cam.bin": {
+        "file": "av-cam.bin",
+        "size_bytes": 12956536,
+        "sha256": "640740f3bbd7e20cf49be3288f496415b1d045020c5b9a46ea77fb187699ab04"
+      },
+      "lensfile.bin": {
+        "file": "lensfile.bin",
+        "size_bytes": 262592,
+        "sha256": "49a08398bd47b917bc54497f247ef19fcb77df593610aea15e4ae0c466e24824"
+      }
+    }
+  },
+  "bkid_catalog_summary": {
+    "r6_102": {
+      "name_table_va": "0x6964fd0",
+      "descriptor_table_va": "0x7071790",
+      "total_entries": 6642
+    },
+    "a7v_200": {
+      "name_table_va": "0x69600b0",
+      "descriptor_table_va": "0x706c7c0",
+      "total_entries": 6642
+    },
+    "r5_400": {
+      "name_table_va": "0x56d37c8",
+      "descriptor_table_va": "0x56685f8",
+      "total_entries": 6514
+    }
+  },
+  "feature_bkid_counts": {
+    "shutter_angle": {
+      "r6_102": 2,
+      "a7v_200": 2,
+      "r5_400": 2
+    },
+    "anamorphic_desqueeze": {
+      "r6_102": 3,
+      "a7v_200": 3,
+      "r5_400": 3
+    },
+    "user_lut": {
+      "r6_102": 317,
+      "a7v_200": 317,
+      "r5_400": 317
+    },
+    "cine_ei": {
+      "r6_102": 0,
+      "a7v_200": 0,
+      "r5_400": 0
+    },
+    "base_iso": {
+      "r6_102": 11,
+      "a7v_200": 11,
+      "r5_400": 11
+    },
+    "dci_4k": {
+      "r6_102": 0,
+      "a7v_200": 0,
+      "r5_400": 0
+    },
+    "dual_gain": {
+      "r6_102": 2,
+      "a7v_200": 2,
+      "r5_400": 0
+    },
+    "xocn": {
+      "r6_102": 0,
+      "a7v_200": 0,
+      "r5_400": 0
+    }
+  },
+  "selected_bkids": {
+    "BKID_APP_SETTING_LANGUAGE": {
+      "r6_102": {
+        "bkid": "0x02cf0418",
+        "catalog_index": 1394,
+        "size_bytes": 1,
+        "scope_flag": 3,
+        "stock_uc2_bank0_hex": "00",
+        "stock_uc2_bank0_attr": "0x40"
+      },
+      "a7v_200": {
+        "bkid": "0x02cf03ff",
+        "catalog_index": 1394,
+        "size_bytes": 1,
+        "scope_flag": 3,
+        "stock_uc2_bank0_hex": "00",
+        "stock_uc2_bank0_attr": "0x40"
+      },
+      "r5_400": {
+        "bkid": "0x02cf03fe",
+        "catalog_index": 1362,
+        "size_bytes": 1,
+        "scope_flag": 3,
+        "stock_uc2_bank0_hex": "00",
+        "stock_uc2_bank0_attr": "0x40"
+      }
+    },
+    "BKID_APP_SETTING_SHUTTER_ANGLE": {
+      "r6_102": {
+        "bkid": "0x02cf138a",
+        "catalog_index": 1112,
+        "stock_uc2_bank0_hex": "10",
+        "stock_uc2_bank0_attr": "0xc0"
+      },
+      "a7v_200": {
+        "bkid": "0x02cf136e",
+        "catalog_index": 1112,
+        "stock_uc2_bank0_hex": "10",
+        "stock_uc2_bank0_attr": "0xc0"
+      },
+      "r5_400": {
+        "bkid": "0x02cf0fda",
+        "catalog_index": 1083,
+        "stock_uc2_bank0_hex": "10",
+        "stock_uc2_bank0_attr": "0xc0"
+      }
+    },
+    "BKID_APP_SETTING_DE_SQUEEZE_DISP": {
+      "r6_102": {
+        "bkid": "0x02cf18c4",
+        "catalog_index": 1577,
+        "stock_uc2_bank0_hex": "00",
+        "stock_uc2_bank0_attr": "0x60"
+      },
+      "a7v_200": {
+        "bkid": "0x02cf1a51",
+        "catalog_index": 1577,
+        "stock_uc2_bank0_hex": "00",
+        "stock_uc2_bank0_attr": "0x60"
+      },
+      "r5_400": {
+        "bkid": "0x02cf18a4",
+        "catalog_index": 1542,
+        "stock_uc2_bank0_hex": "00",
+        "stock_uc2_bank0_attr": "0x60"
+      }
+    },
+    "BKID_APP_SETTING_SELECT_LUT": {
+      "r6_102": {
+        "bkid": "0x02cf1085",
+        "catalog_index": 1205,
+        "stock_uc2_bank0_hex": "01",
+        "stock_uc2_bank0_attr": "0xc0"
+      },
+      "a7v_200": {
+        "bkid": "0x02cf1057",
+        "catalog_index": 1205,
+        "stock_uc2_bank0_hex": "01",
+        "stock_uc2_bank0_attr": "0xc0"
+      },
+      "r5_400": {
+        "bkid": "0x02cf1312",
+        "catalog_index": 1174,
+        "stock_uc2_bank0_hex": "01",
+        "stock_uc2_bank0_attr": "0xc0"
+      }
+    },
+    "BKID_APP_SETTING_BASE_ISO": {
+      "r6_102": {
+        "bkid": "0x02cf107b",
+        "catalog_index": 1124,
+        "stock_uc2_bank0_hex": "02",
+        "stock_uc2_bank0_attr": "0xc0"
+      },
+      "a7v_200": {
+        "bkid": "0x02cf104d",
+        "catalog_index": 1124,
+        "stock_uc2_bank0_hex": "02",
+        "stock_uc2_bank0_attr": "0xc0"
+      },
+      "r5_400": {
+        "bkid": "0x02cf1308",
+        "catalog_index": 1095,
+        "stock_uc2_bank0_hex": "02",
+        "stock_uc2_bank0_attr": "0xc0"
+      }
+    },
+    "BKID_APP_SETTING_DUAL_GAIN_SHOOTING": {
+      "r6_102": {
+        "bkid": "0x02cf1a5b",
+        "catalog_index": 1134,
+        "stock_uc2_bank0_hex": "01",
+        "stock_uc2_bank0_attr": "0xc0"
+      },
+      "a7v_200": {
+        "bkid": "0x02cf1497",
+        "catalog_index": 1134,
+        "stock_uc2_bank0_hex": "01",
+        "stock_uc2_bank0_attr": "0xc0"
+      },
+      "r5_400": null
+    }
+  },
+  "av_cam_xocn_llvc": {
+    "r6_load_base": "0xffffff8001000000",
+    "r6_llvc_table_caller_offset": "0x2defc0",
+    "r6_llvc_table_entries": [
+      {
+        "offset": "0x436b84",
+        "profile_id": 115,
+        "width": 7008,
+        "height": 3942,
+        "field3": 24,
+        "frame_bytes_total": 10582016,
+        "payload_bytes": 10571032,
+        "dma_words_16b": 660689,
+        "approx_bpp": 3.064
+      },
+      {
+        "offset": "0x436b9c",
+        "profile_id": 115,
+        "width": 6000,
+        "height": 3378,
+        "field3": 24,
+        "frame_bytes_total": 7774208,
+        "payload_bytes": 7764696,
+        "dma_words_16b": 485293,
+        "approx_bpp": 3.069
+      },
+      {
+        "offset": "0x436bb4",
+        "profile_id": 115,
+        "width": 4992,
+        "height": 3328,
+        "field3": 24,
+        "frame_bytes_total": 6377472,
+        "payload_bytes": 6368168,
+        "dma_words_16b": 398010,
+        "approx_bpp": 3.071
+      },
+      {
+        "offset": "0x436bcc",
+        "profile_id": 115,
+        "width": 4992,
+        "height": 2808,
+        "field3": 24,
+        "frame_bytes_total": 5386240,
+        "payload_bytes": 5378264,
+        "dma_words_16b": 336141,
+        "approx_bpp": 3.074
+      },
+      {
+        "offset": "0x436be4",
+        "profile_id": 115,
+        "width": 4992,
+        "height": 2632,
+        "field3": 24,
+        "frame_bytes_total": 5050368,
+        "payload_bytes": 5042808,
+        "dma_words_16b": 315175,
+        "approx_bpp": 3.075
+      },
+      {
+        "offset": "0x436bfc",
+        "profile_id": 115,
+        "width": 4096,
+        "height": 2160,
+        "field3": 24,
+        "frame_bytes_total": 3364864,
+        "payload_bytes": 3358568,
+        "dma_words_16b": 209910,
+        "approx_bpp": 3.043
+      },
+      {
+        "offset": "0x436c14",
+        "profile_id": 115,
+        "width": 3840,
+        "height": 2160,
+        "field3": 24,
+        "frame_bytes_total": 3203072,
+        "payload_bytes": 3196776,
+        "dma_words_16b": 199798,
+        "approx_bpp": 3.089
+      },
+      {
+        "offset": "0x436c2c",
+        "profile_id": 116,
+        "width": 7008,
+        "height": 3942,
+        "field3": 24,
+        "frame_bytes_total": 6234112,
+        "payload_bytes": 6223128,
+        "dma_words_16b": 388945,
+        "approx_bpp": 1.805
+      },
+      {
+        "offset": "0x436c44",
+        "profile_id": 116,
+        "width": 6000,
+        "height": 3378,
+        "field3": 24,
+        "frame_bytes_total": 4579328,
+        "payload_bytes": 4569816,
+        "dma_words_16b": 285613,
+        "approx_bpp": 1.808
+      },
+      {
+        "offset": "0x436c5c",
+        "profile_id": 116,
+        "width": 4992,
+        "height": 3328,
+        "field3": 24,
+        "frame_bytes_total": 3756032,
+        "payload_bytes": 3746728,
+        "dma_words_16b": 234170,
+        "approx_bpp": 1.809
+      },
+      {
+        "offset": "0x436c74",
+        "profile_id": 116,
+        "width": 4992,
+        "height": 2808,
+        "field3": 24,
+        "frame_bytes_total": 3172352,
+        "payload_bytes": 3164376,
+        "dma_words_16b": 197773,
+        "approx_bpp": 1.811
+      },
+      {
+        "offset": "0x436c8c",
+        "profile_id": 116,
+        "width": 4992,
+        "height": 2632,
+        "field3": 24,
+        "frame_bytes_total": 2975744,
+        "payload_bytes": 2968184,
+        "dma_words_16b": 185511,
+        "approx_bpp": 1.812
+      },
+      {
+        "offset": "0x436ca4",
+        "profile_id": 116,
+        "width": 4096,
+        "height": 2160,
+        "field3": 24,
+        "frame_bytes_total": 1982464,
+        "payload_bytes": 1976168,
+        "dma_words_16b": 123510,
+        "approx_bpp": 1.793
+      },
+      {
+        "offset": "0x436cbc",
+        "profile_id": 116,
+        "width": 3840,
+        "height": 2160,
+        "field3": 24,
+        "frame_bytes_total": 1886208,
+        "payload_bytes": 1879912,
+        "dma_words_16b": 117494,
+        "approx_bpp": 1.819
+      },
+      {
+        "offset": "0x436cd4",
+        "profile_id": 117,
+        "width": 7008,
+        "height": 3942,
+        "field3": 24,
+        "frame_bytes_total": 4638720,
+        "payload_bytes": 4627736,
+        "dma_words_16b": 289233,
+        "approx_bpp": 1.343
+      },
+      {
+        "offset": "0x436cec",
+        "profile_id": 117,
+        "width": 6000,
+        "height": 3378,
+        "field3": 24,
+        "frame_bytes_total": 3407872,
+        "payload_bytes": 3398360,
+        "dma_words_16b": 212397,
+        "approx_bpp": 1.345
+      },
+      {
+        "offset": "0x436d04",
+        "profile_id": 117,
+        "width": 4992,
+        "height": 3328,
+        "field3": 24,
+        "frame_bytes_total": 2795520,
+        "payload_bytes": 2786216,
+        "dma_words_16b": 174138,
+        "approx_bpp": 1.346
+      },
+      {
+        "offset": "0x436d1c",
+        "profile_id": 117,
+        "width": 4992,
+        "height": 2808,
+        "field3": 24,
+        "frame_bytes_total": 2361344,
+        "payload_bytes": 2353368,
+        "dma_words_16b": 147085,
+        "approx_bpp": 1.348
+      },
+      {
+        "offset": "0x436d34",
+        "profile_id": 117,
+        "width": 4992,
+        "height": 2632,
+        "field3": 24,
+        "frame_bytes_total": 2213888,
+        "payload_bytes": 2206328,
+        "dma_words_16b": 137895,
+        "approx_bpp": 1.348
+      },
+      {
+        "offset": "0x436d4c",
+        "profile_id": 117,
+        "width": 4096,
+        "height": 2160,
+        "field3": 24,
+        "frame_bytes_total": 1474560,
+        "payload_bytes": 1468264,
+        "dma_words_16b": 91766,
+        "approx_bpp": 1.333
+      },
+      {
+        "offset": "0x436d64",
+        "profile_id": 117,
+        "width": 3840,
+        "height": 2160,
+        "field3": 24,
+        "frame_bytes_total": 1404928,
+        "payload_bytes": 1398632,
+        "dma_words_16b": 87414,
+        "approx_bpp": 1.355
+      },
+      {
+        "offset": "0x436d7c",
+        "profile_id": 118,
+        "width": 8192,
+        "height": 4608,
+        "field3": 24,
+        "frame_bytes_total": 5070848,
+        "payload_bytes": 5058120,
+        "dma_words_16b": 316132,
+        "approx_bpp": 1.075
+      },
+      {
+        "offset": "0x436d94",
+        "profile_id": 118,
+        "width": 7008,
+        "height": 3942,
+        "field3": 24,
+        "frame_bytes_total": 3710976,
+        "payload_bytes": 3699992,
+        "dma_words_16b": 231249,
+        "approx_bpp": 1.075
+      },
+      {
+        "offset": "0x436dac",
+        "profile_id": 118,
+        "width": 6000,
+        "height": 3378,
+        "field3": 24,
+        "frame_bytes_total": 2725888,
+        "payload_bytes": 2716376,
+        "dma_words_16b": 169773,
+        "approx_bpp": 1.076
+      },
+      {
+        "offset": "0x436dc4",
+        "profile_id": 118,
+        "width": 4992,
+        "height": 3328,
+        "field3": 24,
+        "frame_bytes_total": 2236416,
+        "payload_bytes": 2227112,
+        "dma_words_16b": 139194,
+        "approx_bpp": 1.077
+      },
+      {
+        "offset": "0x436ddc",
+        "profile_id": 118,
+        "width": 4992,
+        "height": 2808,
+        "field3": 24,
+        "frame_bytes_total": 1888256,
+        "payload_bytes": 1880280,
+        "dma_words_16b": 117517,
+        "approx_bpp": 1.078
+      },
+      {
+        "offset": "0x436df4",
+        "profile_id": 118,
+        "width": 4992,
+        "height": 2632,
+        "field3": 24,
+        "frame_bytes_total": 1771520,
+        "payload_bytes": 1763960,
+        "dma_words_16b": 110247,
+        "approx_bpp": 1.079
+      },
+      {
+        "offset": "0x436e0c",
+        "profile_id": 118,
+        "width": 4096,
+        "height": 2160,
+        "field3": 24,
+        "frame_bytes_total": 1179648,
+        "payload_bytes": 1173352,
+        "dma_words_16b": 73334,
+        "approx_bpp": 1.067
+      },
+      {
+        "offset": "0x436e24",
+        "profile_id": 118,
+        "width": 3840,
+        "height": 2160,
+        "field3": 24,
+        "frame_bytes_total": 1124352,
+        "payload_bytes": 1118056,
+        "dma_words_16b": 69878,
+        "approx_bpp": 1.084
+      }
+    ],
+    "r6_dim_pair_table_callers": [
+      "0x2b97e0",
+      "0x2b9830"
+    ],
+    "r6_dim_pair_table": [
+      {
+        "offset": "0x42f70c",
+        "pair_a": [
+          3840,
+          2160
+        ],
+        "pair_b": [
+          3872,
+          2176
+        ]
+      },
+      {
+        "offset": "0x42f71c",
+        "pair_a": [
+          4992,
+          2808
+        ],
+        "pair_b": [
+          5016,
+          2824
+        ]
+      },
+      {
+        "offset": "0x42f72c",
+        "pair_a": [
+          4992,
+          3328
+        ],
+        "pair_b": [
+          5016,
+          3344
+        ]
+      },
+      {
+        "offset": "0x42f73c",
+        "pair_a": [
+          4992,
+          2632
+        ],
+        "pair_b": [
+          5016,
+          2648
+        ]
+      },
+      {
+        "offset": "0x42f74c",
+        "pair_a": [
+          3872,
+          2176
+        ],
+        "pair_b": [
+          3840,
+          2160
+        ]
+      },
+      {
+        "offset": "0x42f75c",
+        "pair_a": [
+          5016,
+          2824
+        ],
+        "pair_b": [
+          4992,
+          2808
+        ]
+      },
+      {
+        "offset": "0x42f76c",
+        "pair_a": [
+          5016,
+          3344
+        ],
+        "pair_b": [
+          4992,
+          3328
+        ]
+      },
+      {
+        "offset": "0x42f77c",
+        "pair_a": [
+          5016,
+          2648
+        ],
+        "pair_b": [
+          4992,
+          2632
+        ]
+      }
+    ],
+    "string_counts": {
+      "4992X3328": {
+        "r6_102": 4,
+        "a7v_200": 4,
+        "r5_400": 0
+      },
+      "4992X2808": {
+        "r6_102": 4,
+        "a7v_200": 4,
+        "r5_400": 0
+      },
+      "4992X2632": {
+        "r6_102": 4,
+        "a7v_200": 4,
+        "r5_400": 0
+      },
+      "X-OCN": {
+        "r6_102": 8,
+        "a7v_200": 6,
+        "r5_400": 0
+      },
+      "llvc_enc_state": {
+        "r6_102": 7,
+        "a7v_200": 7,
+        "r5_400": 0
+      },
+      "StillMP_Sequence_RAWCODEC_XOCN": {
+        "r6_102": 1,
+        "a7v_200": 1,
+        "r5_400": 0
+      }
+    }
+  },
+  "cpapp_sensor_modes": {
+    "r6_u16_4992x3328_offsets": [
+      "0xc25cdc"
+    ],
+    "r6_u16_9984x6656_count": 17,
+    "a7v_u16_4992x3328_count": 0,
+    "a7v_u16_7008x4672_count": 13
+  },
+  "lensfile_identity": {
+    "identical_across_r6_a7v_r5": true,
+    "size_bytes": 262592,
+    "sha256": "49a08398bd47b917bc54497f247ef19fcb77df593610aea15e4ae0c466e24824",
+    "vx89_entry_count": 32
+  },
+  "runtime_tested": false,
+  "activation_tested": false
+}
