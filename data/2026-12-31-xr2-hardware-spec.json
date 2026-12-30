@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-31",
+  "runtime_tested": false,
+  "r6_exclusive_fpga": {
+    "file": "nflasha3/pwm_fpga.bit",
+    "present_in": [
+      "ILCE-7RM6 (1.02)"
+    ],
+    "absent_in": [
+      "ILCE-7M5 (2.00)",
+      "ILCE-7RM5 (4.00)"
+    ],
+    "bytes": 20331,
+    "sha256": "01b6d0f39baa6bb1c6b11c5193ca977a0c561c4681133a40d569f9e5fd48cf93",
+    "vendor": "Lattice Semiconductor Corporation",
+    "part": "LCMXO3L-1300E-5WLCSP36",
+    "architecture": "xo3c00a",
+    "design_name": "hermes_impl1.ncd",
+    "toolchain": "Diamond (64-bit) 3.14.0.75.2",
+    "bitstream_status": "Final Version 1.95",
+    "build_date": "Mon Sep 08 18:00:07 2025",
+    "rows": 333,
+    "cols": 1080,
+    "bits": 359640,
+    "crc": "0x976D",
+    "header_lines": [
+      "Lattice Semiconductor Corporation Bitstream",
+      "Version:         Diamond (64-bit) 3.14.0.75.2",
+      "Bitstream Status: Final Version 1.95",
+      "Design name: hermes_impl1.ncd",
+      "Architecture: xo3c00a",
+      "Part: LCMXO3L-1300E-5WLCSP36",
+      "Date: Mon Sep 08 18:00:07 2025",
+      "Rows: 333",
+      "Cols: 1080",
+      "Bits: 359640",
+      "Readback:     Off",
+      "Security:     Off",
+      "Bitstream CRC: 0x976D"
+    ]
+  },
+  "dsp_identification": {
+    "dsp2_vendor_toolchain": "Cadence Design Systems Tensilica (Hostless Framework 3.2.0.1)",
+    "r6_a7v_nflasha3_dsp2_identical": true,
+    "r6_a7v_nflasha8_dsp2_identical": true
+  },
+  "models": {
+    "ILCE-7RM6_1.02": {
+      "dtb": {
+        "dtb_file": "linux.dtb",
+        "dtb_bytes": 24489,
+        "dtb_sha256": "ceb10941ddcbb298fcf5da4be54cd30e212bf896bf07221c116ed19451b98d59",
+        "mp_cpu_count": 4,
+        "mp_cpu_compatible": [
+          "arm,cortex-a53"
+        ],
+        "interrupt_controller": [
+          "arm,gic-v3"
+        ],
+        "memory_nodes": {
+          "memory2@640000000": "0x06 0x40000000 0x00 0x20000000",
+          "memory@200000000": "0x02 0x00 0x01 0x80000000"
+        },
+        "peripheral_counts": {
+          "uarts": 4,
+          "spis": 4,
+          "i2cs": 3,
+          "sios": 2,
+          "dmacs": 4,
+          "pcie_rc": 5,
+          "usb_otg": 2
+        },
+        "emmc_compatible": [
+          "f_sdh30,sdhci"
+        ],
+        "has_optee": true,
+        "has_ldec": true,
+        "has_crypto_ram": true,
+        "has_elpmem": false
+      },
+      "boot": {
+        "cp_tmon_cpu_mask": "0x3F",
+        "cp_core_count": 6,
+        "cp_mig_off_flags": [
+          "auto_mig_off=0x30",
+          "ext_tsk_mig_off=0x30",
+          "init_fin_off=0x30"
+        ],
+        "kemco_mem_param": null,
+        "kemco_memrsv_regions": 20,
+        "kemco_memrsv_total_mib": 5693.38,
+        "tomco_dram_regions": 11,
+        "tomco_dram_total_mib": 2931.26
+      },
+      "aux_images": {
+        "nflasha3/pwm_fpga.bit": {
+          "bytes": 20331,
+          "sha256": "01b6d0f39baa6bb1c6b11c5193ca977a0c561c4681133a40d569f9e5fd48cf93"
+        },
+        "nflasha3/subcpu2.bin": {
+          "bytes": 510108,
+          "sha256": "acf7c6f6b8ffc537a7a549b282a19c3d2df856bf3c7148a8eb2acdd5c5bbe307"
+        },
+        "nflasha3/bonobo.bin": {
+          "bytes": 172144,
+          "sha256": "76d1c3be2a4743b3a275e7af2f5eadbea99a028c9f4729ace5c0e7e293917f51"
+        },
+        "nflasha3/dsp2_txt.bin": {
+          "bytes": 596456,
+          "sha256": "ac76e60a0ff02735060bb6fbe14e0c7991b8b3f5850efc6486f9dff593ad9cb5"
+        },
+        "nflasha3/dsp2_dtc.bin": {
+          "bytes": 65536,
+          "sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31"
+        },
+        "nflasha3/dsp2_itc.bin": {
+          "bytes": 8192,
+          "sha256": "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47"
+        },
+        "nflasha3/image.vbf": {
+          "bytes": 4604928,
+          "sha256": "0661379a6af1776d8b06550ca86e0946f435cb72d7d4447afd5c51ecc4b292e2"
+        },
+        "nflasha3/vmlinux.bin": {
+          "bytes": 11003912,
+          "sha256": "3bd84fbe526606fd47cbbab24677200296824bf3c478fe0afb10c53d1c0d60b4"
+        },
+        "nflasha8/dsp1_txt.bin": {
+          "bytes": 176412,
+          "sha256": "6cfe6b24f450366cb6ae2a69cb1454579bce1ba9d1f6553a2fb0afe7bf041a51"
+        },
+        "nflasha8/dsp2_txt.bin": {
+          "bytes": 596376,
+          "sha256": "63a4705f480cfceec4e068d035a5982a6308295af8c1596a07639f5597ab7e71"
+        },
+        "nflasha8/dsp2_dtc.bin": {
+          "bytes": 65536,
+          "sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31"
+        },
+        "nflasha8/dsp2_itc.bin": {
+          "bytes": 8192,
+          "sha256": "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47"
+        },
+        "nflasha8/pcie_phy_fw.bin": {
+          "bytes": 16384,
+          "sha256": "963669fdc92d57141fa41095ecd7c5a1b972162d2e699a702ebfc8b6c1ef64dc"
+        }
+      }
+    },
+    "ILCE-7M5_2.00": {
+      "dtb": {
+        "dtb_file": "linux.dtb",
+        "dtb_bytes": 24489,
+        "dtb_sha256": "ff22376ca0a36bb7287544e205f38db4c277ef323bb1ea098a68936c5acb842c",
+        "mp_cpu_count": 4,
+        "mp_cpu_compatible": [
+          "arm,cortex-a53"
+        ],
+        "interrupt_controller": [
+          "arm,gic-v3"
+        ],
+        "memory_nodes": {
+          "memory2@640000000": "0x06 0x40000000 0x00 0x20000000",
+          "memory@200000000": "0x02 0x00 0x01 0x00"
+        },
+        "peripheral_counts": {
+          "uarts": 4,
+          "spis": 4,
+          "i2cs": 3,
+          "sios": 2,
+          "dmacs": 4,
+          "pcie_rc": 5,
+          "usb_otg": 2
+        },
+        "emmc_compatible": [
+          "f_sdh30,sdhci"
+        ],
+        "has_optee": true,
+        "has_ldec": true,
+        "has_crypto_ram": true,
+        "has_elpmem": false
+      },
+      "boot": {
+        "cp_tmon_cpu_mask": "0x3F",
+        "cp_core_count": 6,
+        "cp_mig_off_flags": [
+          "auto_mig_off=0x30",
+          "ext_tsk_mig_off=0x30",
+          "init_fin_off=0x30"
+        ],
+        "kemco_mem_param": null,
+        "kemco_memrsv_regions": 15,
+        "kemco_memrsv_total_mib": 3710.38,
+        "tomco_dram_regions": 12,
+        "tomco_dram_total_mib": 2931.26
+      },
+      "aux_images": {
+        "nflasha3/subcpu2.bin": {
+          "bytes": 510108,
+          "sha256": "76d9a68bf5b59414821fdddc9a8f2571043837221a2d494105c2468e12dbbe17"
+        },
+        "nflasha3/bonobo.bin": {
+          "bytes": 172144,
+          "sha256": "2038903b7c6d1f60d22164d2bc21f3697c798caa59064e9a53787e2f8909153f"
+        },
+        "nflasha3/dsp2_txt.bin": {
+          "bytes": 596456,
+          "sha256": "ac76e60a0ff02735060bb6fbe14e0c7991b8b3f5850efc6486f9dff593ad9cb5"
+        },
+        "nflasha3/dsp2_dtc.bin": {
+          "bytes": 65536,
+          "sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31"
+        },
+        "nflasha3/dsp2_itc.bin": {
+          "bytes": 8192,
+          "sha256": "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47"
+        },
+        "nflasha3/image.vbf": {
+          "bytes": 4604480,
+          "sha256": "892bdaf70e3c268dfab8191f89538bc6dea9ba7a4489c30be5058b040865ece1"
+        },
+        "nflasha3/vmlinux.bin": {
+          "bytes": 11003912,
+          "sha256": "b907775b223736b15350436cf06abcec33ef2579d57b4ab10493721657e293e3"
+        },
+        "nflasha8/dsp1_txt.bin": {
+          "bytes": 176716,
+          "sha256": "dfcc2ff2d89885d9aaad0b1e2d45d9dae8556a0071380dfb8322a076a0cfacd3"
+        },
+        "nflasha8/dsp2_txt.bin": {
+          "bytes": 596376,
+          "sha256": "63a4705f480cfceec4e068d035a5982a6308295af8c1596a07639f5597ab7e71"
+        },
+        "nflasha8/dsp2_dtc.bin": {
+          "bytes": 65536,
+          "sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31"
+        },
+        "nflasha8/dsp2_itc.bin": {
+          "bytes": 8192,
+          "sha256": "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47"
+        },
+        "nflasha8/pcie_phy_fw.bin": {
+          "bytes": 16384,
+          "sha256": "963669fdc92d57141fa41095ecd7c5a1b972162d2e699a702ebfc8b6c1ef64dc"
+        }
+      }
+    },
+    "ILCE-7RM5_4.00": {
+      "dtb": {
+        "dtb_file": "cxd90057.dtb",
+        "dtb_bytes": 16841,
+        "dtb_sha256": "be15e28c10b1468756132a5662a91dc65003ca0a8509c2233f863d31934cf679",
+        "mp_cpu_count": 4,
+        "mp_cpu_compatible": [
+          "arm,cortex-a35"
+        ],
+        "interrupt_controller": [
+          "arm,gic-400"
+        ],
+        "memory_nodes": {
+          "memory@400000000": "0x04 0x00 0x02 0x00"
+        },
+        "peripheral_counts": {
+          "uarts": 5,
+          "spis": 5,
+          "i2cs": 2,
+          "sios": 0,
+          "dmacs": 2,
+          "pcie_rc": 5,
+          "usb_otg": 1
+        },
+        "emmc_compatible": [
+          "arasan,sdhci"
+        ],
+        "has_optee": false,
+        "has_ldec": false,
+        "has_crypto_ram": false,
+        "has_elpmem": true
+      },
+      "boot": {
+        "cp_tmon_cpu_mask": "0x0F",
+        "cp_core_count": 4,
+        "cp_mig_off_flags": [],
+        "kemco_mem_param": "4G",
+        "kemco_memrsv_regions": 13,
+        "kemco_memrsv_total_mib": 3738.38,
+        "tomco_dram_regions": 5,
+        "tomco_dram_total_mib": 2828.0
+      },
+      "aux_images": {
+        "nflasha3/bonobo.bin": {
+          "bytes": 172144,
+          "sha256": "81b7962f207dea9878c9b919e3d444aa734fb9ac93de26a71bbf634a71984ed0"
+        },
+        "nflasha3/adam_app.bin": {
+          "bytes": 473988,
+          "sha256": "8183d014a20d5317c15d37437baec73253f156ca999ec285b5c3b37d7d719c8c"
+        },
+        "nflasha3/vmlinux.bin": {
+          "bytes": 6610952,
+          "sha256": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66"
+        },
+        "nflasha8/pcie_phy_fw.bin": {
+          "bytes": 16384,
+          "sha256": "963669fdc92d57141fa41095ecd7c5a1b972162d2e699a702ebfc8b6c1ef64dc"
+        }
+      }
+    }
+  }
+}

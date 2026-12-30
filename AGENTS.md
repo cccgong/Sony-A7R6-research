@@ -34,6 +34,7 @@ When a key or tool fails, distinguish input corruption, container format, suppor
 | Path | Purpose |
 | --- | --- |
 | `README.md` | Research scope, current status, and links to records |
+| `docs/findings.md` | Consolidated hardware specifications, verified results, and open research notes |
 | `docs/research/` | Dated experiments and compatibility investigations |
 | `docs/sources.md` | External sources, their uses, and applicability |
 | `data/` | Public hashes and structured measurements |
