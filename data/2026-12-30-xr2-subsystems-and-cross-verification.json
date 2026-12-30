@@ -1,0 +1,680 @@
+{
+  "date": "2026-12-30",
+  "runtime_tested": false,
+  "bk4_0x00280030_cross_model": {
+    "R6_1.02": {
+      "profile_files": 14,
+      "checksum_valid_banks": 28,
+      "record_size_bytes": 128,
+      "bytes_0x06_0x09_hex": "03 01 03 01",
+      "row0_u16": [
+        66,
+        66,
+        66,
+        259,
+        259
+      ],
+      "all_12_rows_identical": true,
+      "distinct_rows_u16": [
+        [
+          66,
+          66,
+          66,
+          259,
+          259
+        ]
+      ],
+      "tail_8_bytes_hex": "00 00 00 00 00 00 00 00",
+      "bkid_0x00280037_ascii": "Anton",
+      "bkid_0x00280038_ascii": "Digital"
+    },
+    "A7V_2.00": {
+      "profile_files": 17,
+      "checksum_valid_banks": 34,
+      "record_size_bytes": 128,
+      "bytes_0x06_0x09_hex": "45 00 45 00",
+      "row0_u16": [
+        69,
+        69,
+        69,
+        69,
+        69
+      ],
+      "all_12_rows_identical": true,
+      "distinct_rows_u16": [
+        [
+          69,
+          69,
+          69,
+          69,
+          69
+        ]
+      ],
+      "tail_8_bytes_hex": "00 00 00 00 00 00 00 00",
+      "bkid_0x00280037_ascii": "Anton",
+      "bkid_0x00280038_ascii": "Digital"
+    },
+    "R5_4.00": {
+      "profile_files": 12,
+      "checksum_valid_banks": 24,
+      "record_size_bytes": 128,
+      "bytes_0x06_0x09_hex": "62 00 62 00",
+      "row0_u16": [
+        95,
+        95,
+        98,
+        98,
+        98
+      ],
+      "all_12_rows_identical": false,
+      "distinct_rows_u16": [
+        [
+          69,
+          69,
+          69,
+          69,
+          69
+        ],
+        [
+          75,
+          75,
+          77,
+          77,
+          77
+        ],
+        [
+          95,
+          95,
+          98,
+          98,
+          98
+        ]
+      ],
+      "tail_8_bytes_hex": "00 00 00 00 00 00 00 00",
+      "bkid_0x00280037_ascii": "",
+      "bkid_0x00280038_ascii": ""
+    },
+    "A6700": {
+      "profile_files": 12,
+      "checksum_valid_banks": 24,
+      "record_size_bytes": 128,
+      "bytes_0x06_0x09_hex": "45 00 45 00",
+      "row0_u16": [
+        69,
+        69,
+        69,
+        69,
+        69
+      ],
+      "all_12_rows_identical": true,
+      "distinct_rows_u16": [
+        [
+          69,
+          69,
+          69,
+          69,
+          69
+        ]
+      ],
+      "tail_8_bytes_hex": "00 00 00 00 00 00 00 00",
+      "bkid_0x00280037_ascii": "Anton",
+      "bkid_0x00280038_ascii": "Digital"
+    }
+  },
+  "cpapp_cross_verification": {
+    "r6_cpapp_size_bytes": 19746528,
+    "r6_cpapp_sha256": "f1dc9fc587584dd8c0785dddfab80941508ac992beb034465dfad86a19bd1ef0",
+    "a7v_cpapp_size_bytes": 19292760,
+    "a7v_cpapp_sha256": "c9d3a351f761ca1e99f8b2262a96eec61fe2635ac9fd0bee499417f84f92ac99",
+    "matches_yangzhihong23_sha256": true,
+    "subsystem_0x0028_loader": {
+      "loader_va": "0x0B92E2BE",
+      "caller_va": "0x0B92CC70",
+      "table_va": "0x0BC1DD5C",
+      "table_entry_count": 39,
+      "ram_struct_base": "0x0C4E20B0",
+      "entry_0x00280030": {
+        "index": 6,
+        "bkid": "0x00280030",
+        "ram_dst": "0x0C4E23EA",
+        "size": 128
+      },
+      "consumer_load_0x00280030_va": "0x0B92E8E6",
+      "consumer_load_0x00280030_insn": "ldrh.w r3, [r5, #0x240]",
+      "consumer_add_0x00280031_va": "0x0B92EAA6",
+      "consumer_add_0x00280031_insn": "ldrh.w r0, [r5, #0x640]",
+      "frontcon_strings": [
+        "HOSTtoHWEndData2",
+        "SendHWEndData",
+        "SendHWEndData2",
+        "initFrontconInitData"
+      ]
+    },
+    "yangzhihong23_verified_checks": {
+      "exposure_marker_va": "0x0B776082",
+      "interval_ms_to_speed_code": {
+        "8": 120,
+        "16": 60,
+        "33": 30,
+        "50": 20,
+        "66": 15,
+        "100": 10,
+        "200_or_other": 5,
+        "0_or_non_state4": 0
+      },
+      "aed_wait_va": "0x0B3B352A",
+      "aed_branch_va": "0x0B3B3538",
+      "aed_send_str": ">>> [AED] Send StartDetection",
+      "aed_skip_str": "Skip latched StartDetection ",
+      "aed_source_file": "sequence_monitoring.cpp",
+      "afcalc_ref_va": "0x0B579246",
+      "afcalc_str_va": "0x0BD88218"
+    },
+    "dualgain_and_llvc_cpapp": {
+      "r6_dualgain_strings": [
+        "IMG:Async init DualGainHcLcCorrect WorkAround",
+        "IMG:MCONV_HI is invalid in DualGain mode. Mconv:%d",
+        "IMG:MCONV_HI is invalid in DualGain mode. Mconv_Zaf:%d"
+      ],
+      "a7v_dualgain_strings": [
+        "FW: InnerGetInfo: img_mode Replace DualGain after:%04X",
+        "FW: InnerGetInfo: img_mode Replace DualGain before:%04X",
+        "FW: InnerGetInfo: img_mode Replace DualGain:%04X",
+        "IMG:DualGain adjustment value NG sensor. Workaround needed.",
+        "IMG:DualGain adjustment value OK sensor. No workaround needed.",
+        "IMG:DualGain adjustment value debug enable.",
+        "IMG:MCONV_HI is invalid in DualGain mode. Mconv:%d",
+        "IMG:MCONV_HI is invalid in DualGain mode. Mconv_Zaf:%d"
+      ],
+      "r5_dualgain_strings": [],
+      "r6_llvc_xocn_strings": [
+        "FW: XOCN_TYPE[%d]",
+        "HLG_LLVC",
+        "PBL_AIC_PORT_G7_LLVC_CP_R0",
+        "PBL_AIC_PORT_G7_LLVC_CP_W0",
+        "PG_LLVC"
+      ],
+      "a7v_llvc_xocn_strings": [
+        "FW: %s: bwlimit_raw(XOCN) value err. [%d]",
+        "FW: XOCN_TYPE[%d]",
+        "HLG_LLVC",
+        "PBL_AIC_PORT_G7_LLVC_CP_R0",
+        "PBL_AIC_PORT_G7_LLVC_CP_W0",
+        "PG_LLVC",
+        "[%d] %s: bwlimit_raw(XOCN)=%d"
+      ],
+      "r5_llvc_xocn_strings": []
+    }
+  },
+  "media_and_videoparamcomb": {
+    "r6_libInfraMediaCommon_size": 439536,
+    "r6_libInfraMediaCommon_sha256": "8ec4eda3fe8bd5539b500989dbc8671c74f2fff5dbe09bfaa892252b5b86216d",
+    "a7v_libInfraMediaCommon_size": 431304,
+    "nvme_decodelinkspeed_table_va": "0x50700",
+    "nvme_decodelinkspeed_bps": {
+      "code_1": 2500000000,
+      "code_2": 5000000000,
+      "code_3": 8000000000,
+      "code_4": 16000000000
+    },
+    "hostpcilink_ioctl": "0xC00C630B",
+    "vpg_modules": [
+      "MediaCommon_Drv_Nvme_VPG_P4.c",
+      "MediaCommon_Drv_Nvme_VPG_P5.c"
+    ],
+    "r6_only_tk1_strings": [
+      "[TK1] MinWriteSpeed_Seq4M       : %d ",
+      "[TK1] MinWriteSpeed_Seq16M_ES   : %d "
+    ],
+    "bk4_subsystems_used": [
+      "0x00D5",
+      "0x00FA"
+    ],
+    "bk4_0x0028_referenced": false,
+    "libmpr_videoparamcomb": {
+      "entries": 22,
+      "entry_bytes": 24,
+      "r6_va": "0x36F248",
+      "a7v_va": "0x36E1C8",
+      "r6_a7v_byte_identical": true
+    }
+  },
+  "usr_diffs": {
+    "kmod": {
+      "counts": {
+        "R6_1.02": 127,
+        "A7V_2.00": 127,
+        "R5_4.00": 121
+      },
+      "r6_only_vs_a7v": [],
+      "a7v_only_vs_r6": [],
+      "xr2_new_vs_r5": [
+        "adsp.ko",
+        "ax88796b.ko",
+        "ax_usb_nic.ko",
+        "cfg80211.ko",
+        "crypto_drv.ko",
+        "crypto_ram.ko",
+        "fechw_drv.ko",
+        "fwnode_mdio.ko",
+        "mc.ko",
+        "mdio_devres.ko",
+        "pci_endpoint_test.ko",
+        "pwrseq_emmc.ko",
+        "pwrseq_simple.ko",
+        "r8152v.ko",
+        "r8153_ecm.ko",
+        "scsi_common.ko",
+        "selftests.ko",
+        "sio.ko",
+        "u_audio.ko",
+        "ud_icdt_proxy.ko",
+        "uipcpub-if.ko",
+        "usb_pmg1.ko",
+        "videobuf2-common.ko",
+        "videobuf2-dma-sg.ko",
+        "wlan_cnss_core_pcie.ko"
+      ],
+      "removed_vs_r5": [
+        "arc4.ko",
+        "ccm.ko",
+        "crypto_kapi.ko",
+        "dev_fec.ko",
+        "drv_fec.ko",
+        "elpmem.ko",
+        "elppdu.ko",
+        "elpspacc.ko",
+        "elpspaccusr.ko",
+        "media.ko",
+        "nls_utf8.ko",
+        "pci_ep_cp.ko",
+        "pcie-if.ko",
+        "pcieatu.ko",
+        "rtcTimeConverter.ko",
+        "usb_beets.ko",
+        "v4l2-common.ko",
+        "videobuf2-core.ko",
+        "wlanIrq.ko"
+      ]
+    },
+    "lib": {
+      "counts": {
+        "R6_1.02": 244,
+        "A7V_2.00": 243,
+        "R5_4.00": 219
+      },
+      "r6_only_vs_a7v": [
+        "libInfraAltModeUsb.so",
+        "libInfraBattAuth.so",
+        "libsrt.so.1.5",
+        "libwebsockets.so.19"
+      ],
+      "a7v_only_vs_r6": [
+        "libsrt.so.1.4",
+        "libul_xml.so",
+        "libwebsockets.so.18"
+      ],
+      "xr2_new_vs_r5": [
+        "aarch64-linux-gnu",
+        "crypto_if.so",
+        "fecIp_if.so",
+        "gcc",
+        "libDiffManageLogger.so",
+        "libInfraAltModeUsb.so",
+        "libInfraBattAuth.so",
+        "libInfraBluetoothClassic.so",
+        "libInfraMFi.so",
+        "libInfraMFiCommon.so",
+        "libInfraMFiUsbConnectionManager.so",
+        "libInfraUpdaterServer.so",
+        "libMpApp.so",
+        "libaudioa2dpdefault_qca.so",
+        "libbam_uipc.so",
+        "libbluetoothdefault_qca.so",
+        "libbt-vendor_qca.so",
+        "libbz2.so.1.0.4",
+        "libcap.so.2.32",
+        "libckteec.so",
+        "libckteec.so.0",
+        "libckteec.so.0.1",
+        "libckteec.so.0.1.0",
+        "libcryptsetup.so.12.5.0",
+        "libcurl.so.4",
+        "libdbus-1.so.3.19.11",
+        "libdevmapper.so.1.02.1",
+        "libdns-export.so.1109.0.1",
+        "libext2fs.so.2.4",
+        "libgpg-error.so.0.28.0",
+        "libhistory.so.5.2",
+        "libimobiledevice-1.0.so",
+        "libimobiledevice-1.0.so.6",
+        "libimobiledevice-1.0.so.6.0.0",
+        "libirs-export.so.161.0.1",
+        "libisc-export.so.1105.0.0",
+        "libisccfg-export.so.163.0.5",
+        "libkeyutils.so.1.8",
+        "liblzma.so.5.2.4",
+        "libmdt.so",
+        "libmnl.so.0.2.0",
+        "libncurses.so.5.9",
+        "libncursesw.so.5.9",
+        "libncursesw.so.6.2",
+        "libnl-3.so.200.26.0",
+        "libnl-genl-3.so.200.26.0",
+        "libnss_hesiod-2.31.so",
+        "libnss_nisplus-2.31.so",
+        "libotp.so",
+        "libpamc.so.0.82.1",
+        "libpcprofile.so",
+        "libpcre.so.3.13.3",
+        "libpcreposix.so.3.13.3",
+        "libplist++-2.0.so",
+        "libplist++-2.0.so.3",
+        "libplist++-2.0.so.3.3.0",
+        "libplist-2.0.so",
+        "libplist-2.0.so.3",
+        "libplist-2.0.so.3.3.0",
+        "libprocps.so.8.0.2",
+        "libreadline.so.5.2",
+        "libsepol.so.1",
+        "libseteec.so",
+        "libseteec.so.0",
+        "libseteec.so.0.1",
+        "libseteec.so.0.1.0",
+        "libsmartcols.so.1.1.0",
+        "libsrt.so.1.5",
+        "libss.so.2.0",
+        "libsystemd.so.0.28.0",
+        "libteeacl.so",
+        "libteeacl.so.0",
+        "libteeacl.so.0.1",
+        "libteeacl.so.0.1.0",
+        "libteec.so",
+        "libteec.so.2",
+        "libteec.so.2.0",
+        "libteec.so.2.0.0",
+        "libtinfo.so.5.9",
+        "libtinfo.so.6.2",
+        "libudev.so.1.6.17",
+        "libupdatersec.so",
+        "libusb-1.0.so.0.2.0",
+        "libusbmuxd-2.0.so",
+        "libusbmuxd-2.0.so.6",
+        "libusbmuxd-2.0.so.6.0.0",
+        "libwebsockets.so.19",
+        "ta"
+      ],
+      "removed_vs_r5": [
+        "libBackupManager.so",
+        "libCurlResourcePermission.so",
+        "libInfraBluetoothWoLEBoot.so",
+        "libInfraError.so",
+        "libInfraMetaSupplier.so",
+        "libInfraSKD.so",
+        "libSoundTouch.so.1.0.0",
+        "libaudioa2dpdefault.so",
+        "libbluetoothdefault.so",
+        "libbt-vendor.so",
+        "libcrypto-ram.so",
+        "libcrypto.so.3",
+        "libevent-2.1.so.6.0.2",
+        "libfec.so",
+        "libffi.so.6.0.4",
+        "libgio-2.0.so.0.6400.6",
+        "libglib-2.0.so.0.6400.6",
+        "libgmodule-2.0.so.0.6400.6",
+        "libgobject-2.0.so.0.6400.6",
+        "libhardware.so",
+        "libimobiledevice.so",
+        "libimobiledevice.so.6",
+        "libimobiledevice.so.6.0.0",
+        "libiw.so.30",
+        "libjemalloc.so.2",
+        "libjemalloc_ds.so.2",
+        "libjsoncpp.so",
+        "libjsoncpp.so.1.9.4",
+        "libjsoncpp.so.24",
+        "libnl-3.so.200.20.0",
+        "libnl-cli-3.so.200.20.0",
+        "libnl-genl-3.so.200.20.0",
+        "libnl-nf-3.so.200.20.0",
+        "libnl-route-3.so.200.20.0",
+        "libopus.so.0.8.0",
+        "libpam.so.0.84.2",
+        "libpcap.so.1.8.1",
+        "libpcre.so.1.2.12",
+        "libplist++.so",
+        "libplist++.so.3",
+        "libplist++.so.3.2.0",
+        "libplist.so",
+        "libplist.so.3",
+        "libplist.so.3.2.0",
+        "libpng.so.16.37",
+        "libpopt.so.0.0.0",
+        "libprocps.so.6.0.0",
+        "libspaccdev.so",
+        "libsrt.so.1.4",
+        "libssh2.so.1.0.1",
+        "libssl.so.3",
+        "libssp.so.0.0.0",
+        "libstdc++.so.6.0.22",
+        "libul_xml.so",
+        "libupdatermedia.so",
+        "libusb-1.0.so.0.1.0",
+        "libusbmuxd.so",
+        "libusbmuxd.so.6",
+        "libusbmuxd.so.6.0.0",
+        "libwebsockets.so.18",
+        "libzbar.so.0",
+        "ossl-modules",
+        "xtables"
+      ]
+    },
+    "bin": {
+      "counts": {
+        "R6_1.02": 65,
+        "A7V_2.00": 65,
+        "R5_4.00": 54
+      },
+      "r6_only_vs_a7v": [],
+      "a7v_only_vs_r6": [],
+      "xr2_new_vs_r5": [
+        "WlTestCommandExe.sh",
+        "chattr",
+        "du",
+        "exec_plugin.sh",
+        "lsattr",
+        "mkfifo",
+        "mktemp",
+        "top",
+        "ud_darwin_init.elf",
+        "us_error.sh",
+        "vmstat"
+      ],
+      "removed_vs_r5": []
+    },
+    "scenario": {
+      "counts": {
+        "R6_1.02": 26,
+        "A7V_2.00": 26,
+        "R5_4.00": 26
+      },
+      "r6_only_vs_a7v": [],
+      "a7v_only_vs_r6": [],
+      "xr2_new_vs_r5": [],
+      "removed_vs_r5": []
+    }
+  },
+  "r6_only_libraries": {
+    "libInfraAltModeUsb.so": {
+      "size_bytes": 22968,
+      "sha256": "0103227f69053c80771bbea41b8afbe1d3552bc0b33f55e23aaec0eeb0cd43de",
+      "dt_needed": [
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "defined_dynsym_count": 34,
+      "key_exports": [
+        "UsbInfraAltMode_Exit",
+        "UsbInfraAltMode_Init",
+        "_ZN15UsbInfraAltMode11SetPortRoleEN18DefUsbInfraAltMode20USBINFRAALTMODE_PORTEb",
+        "_ZN15UsbInfraAltMode16SetAlternateModeEN18DefUsbInfraAltMode20USBINFRAALTMODE_PORTEb",
+        "_ZN15UsbInfraAltMode20SendAltModeDeviceEvtEN18DefUsbInfraAltMode20USBINFRAALTMODE_PORTENS0_22USBINFRAALTMODE_DEVICEE"
+      ]
+    },
+    "libInfraBattAuth.so": {
+      "size_bytes": 18720,
+      "sha256": "92620b2c9c63ca23b784bc06112bf73ebb27b185937021e8b2c5d3d2158a3198",
+      "dt_needed": [
+        "libosal_uipc.so",
+        "libosal_utm.so",
+        "libc.so.6",
+        "ld-linux-aarch64.so.1"
+      ],
+      "defined_dynsym_count": 27,
+      "key_exports": [
+        "InfraBatteryAuthCreateThread",
+        "InfraBatteryAuth_exit",
+        "InfraBatteryAuth_init",
+        "exit_custom_lib",
+        "init_custom_lib"
+      ]
+    },
+    "libIMDB_references": {
+      "r6_has_libInfraAltModeUsb": true,
+      "a7v_has_libInfraAltModeUsb": false,
+      "r6_has_libInfraBattAuth": true,
+      "a7v_has_libInfraBattAuth": true
+    }
+  },
+  "wifi_6e": {
+    "r6_a7v_qcom_cfg_identical": true,
+    "r6_a7v_qcom_cfg_bytes": 3330,
+    "r5_qcom_cfg_bytes": 10148,
+    "r6_a7v_amss_identical": true,
+    "r6_a7v_amss_bytes": 5181440,
+    "r6_a7v_amss_sha256": "6da3aee4d5100693cef4fc1a77968b62d37111bdf959d114dc71df3c4b3a6534",
+    "amss_firmware_version": "WLAN.HSP.1.1-04338-QCAHSPSWPL_V2_SILICONZ_CE-1",
+    "r6_a7v_bdf_files": [
+      "bdwlan_2cx_HH.e8c",
+      "bdwlan_2cx_HS.e8c",
+      "bdwlan_2cx_SH.e8c",
+      "bdwlan_2cx_SS.e8c",
+      "bdwlang_2cx_HH.e8c",
+      "bdwlang_2cx_HS.e8c",
+      "bdwlang_2cx_SH.e8c",
+      "bdwlang_2cx_SS.e8c"
+    ],
+    "r5_bdf_files": [
+      "bdwlan30_1vy_rc_sHH.bin",
+      "bdwlan30_1vy_rc_sHL.bin",
+      "bdwlan30_1vy_rc_sLH.bin",
+      "bdwlan30_1vy_rc_sLL.bin"
+    ],
+    "key_qcom_cfg_values": {
+      "oem_6g_support_disable": "0",
+      "active_max_channel_time_6g": "60",
+      "passive_max_channel_time_6g": "60",
+      "gEnable2x2": "1",
+      "gSetTxChainmask1x1": "1",
+      "gSetRxChainmask1x1": "1",
+      "he_mcs_12_13_support": "0",
+      "enable_twt": "1",
+      "bcast_twt": "1",
+      "sae_single_pmk_feature_enabled": "1",
+      "gChannelBondingMode24GHz": "0",
+      "gChannelBondingMode5GHz": "1"
+    }
+  },
+  "kemco_boot_params": {
+    "r6_has_gicv3_pseudo_nmi": false,
+    "a7v_has_gicv3_pseudo_nmi": true,
+    "r6_has_warm_lz77": true,
+    "a7v_has_warm_lz77": true,
+    "r5_has_warm_lz77": false,
+    "r6_extra_2gib_memrsv": true,
+    "a7v_extra_2gib_memrsv": false,
+    "r6_pcie_speed_params": [
+      "pcie.speed0=1"
+    ],
+    "a7v_pcie_speed_params": [
+      "pcie.speed0=1"
+    ]
+  },
+  "dtb_pcie_root_complexes": [
+    {
+      "node": "pcie@f0000000",
+      "status": "okay",
+      "compatible": "cxd,pcie-rc",
+      "lin_pcie_ch": 0
+    },
+    {
+      "node": "pcie@f0400000",
+      "status": "okay",
+      "compatible": "cxd,pcie-rc",
+      "lin_pcie_ch": 1
+    },
+    {
+      "node": "pcie@f0800000",
+      "status": "okay",
+      "compatible": "cxd,pcie-rc",
+      "lin_pcie_ch": 2
+    },
+    {
+      "node": "pcie@fc800000",
+      "status": "okay",
+      "compatible": "cxd,pcie-rc",
+      "lin_pcie_ch": 3
+    },
+    {
+      "node": "pcie@fc000000",
+      "status": "okay",
+      "compatible": "cxd,pcie-rc",
+      "lin_pcie_ch": 4
+    }
+  ],
+  "dtb_has_max_link_speed": false,
+  "wbi2_headers": {
+    "R6_1.02": {
+      "partition_image_bytes": 102317504,
+      "magic": "WBI2",
+      "header_0x08": "0x57f",
+      "flags_0x10": "0x9",
+      "lz77_compressed": true,
+      "resume_phys_addr": "0x2007e4b68",
+      "format_version_0x20": "0x20060224",
+      "payload_offset": "0x200",
+      "payload_bytes": 101965312,
+      "uncompressed_dram_bytes": 351817728,
+      "compression_ratio": 3.45
+    },
+    "A7V_2.00": {
+      "partition_image_bytes": 93401152,
+      "magic": "WBI2",
+      "header_0x08": "0x4c9",
+      "flags_0x10": "0x9",
+      "lz77_compressed": true,
+      "resume_phys_addr": "0x2007e8b68",
+      "format_version_0x20": "0x20060224",
+      "payload_offset": "0x200",
+      "payload_bytes": 93060608,
+      "uncompressed_dram_bytes": 314712064,
+      "compression_ratio": 3.38
+    },
+    "R5_4.00": {
+      "partition_image_bytes": 243789184,
+      "magic": "WBI2",
+      "header_0x08": "0x536",
+      "flags_0x10": "0x0",
+      "lz77_compressed": false,
+      "resume_phys_addr": "0x4004a87f0",
+      "format_version_0x20": "0x20060224",
+      "payload_offset": "0x200",
+      "payload_bytes": 243441664,
+      "uncompressed_dram_bytes": 271187968,
+      "compression_ratio": 1.11
+    }
+  }
+}
