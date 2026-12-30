@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-30",
+  "environment": {
+    "python": "3.14.2"
+  },
+  "rtti_sensors": {
+    "r6_102": {
+      "cpapp_size_bytes": 19746528,
+      "cpapp_sha256": "f1dc9fc587584dd8c0785dddfab80941508ac992beb034465dfad86a19bd1ef0",
+      "imager_rtti": [
+        "N6Camera6Imager14ArgoSlvsecLinkE",
+        "N6Camera6Imager14ArgoSlvsecMphyE",
+        "N6Camera6Imager14ImagerCtrlBaseE",
+        "N6Camera6Imager14ImagerDrvParamE",
+        "N6Camera6Imager16ArgoSlvsecDriverE",
+        "N6Camera6Imager21ImagerDrvParam_IMX01DE",
+        "N6Camera6Imager6IMX01D19C_ImagerCtrl_IMX01DE"
+      ],
+      "mount_divided_info_modules": [
+        "Mount_DividedInfo_BreathingCorrectionData.cpp",
+        "Mount_DividedInfo_CamCurveData.cpp",
+        "Mount_DividedInfo_ColorShading2GData.cpp",
+        "Mount_DividedInfo_EclipseData.cpp",
+        "Mount_DividedInfo_FnoCorrectAbility.cpp",
+        "Mount_DividedInfo_FnoCorrectAbilityInfo.cpp",
+        "Mount_DividedInfo_IrisDrivabilityData.cpp",
+        "Mount_DividedInfo_SteadyShotInfo.cpp"
+      ]
+    },
+    "a7v_200": {
+      "cpapp_size_bytes": 19292760,
+      "cpapp_sha256": "c9d3a351f761ca1e99f8b2262a96eec61fe2635ac9fd0bee499417f84f92ac99",
+      "imager_rtti": [
+        "N6Camera6Imager14ArgoSlvsecLinkE",
+        "N6Camera6Imager14ArgoSlvsecMphyE",
+        "N6Camera6Imager14ImagerCtrlBaseE",
+        "N6Camera6Imager14ImagerDrvParamE",
+        "N6Camera6Imager16ArgoSlvsecDriverE",
+        "N6Camera6Imager21ImagerDrvParam_IMX910E",
+        "N6Camera6Imager6IMX91019C_ImagerCtrl_IMX910E"
+      ],
+      "mount_divided_info_modules": [
+        "Mount_DividedInfo_BreathingCorrectionData.cpp",
+        "Mount_DividedInfo_CamCurveData.cpp",
+        "Mount_DividedInfo_ColorShading2GData.cpp",
+        "Mount_DividedInfo_EclipseData.cpp",
+        "Mount_DividedInfo_FnoCorrectAbility.cpp",
+        "Mount_DividedInfo_FnoCorrectAbilityInfo.cpp",
+        "Mount_DividedInfo_IrisDrivabilityData.cpp",
+        "Mount_DividedInfo_SteadyShotInfo.cpp"
+      ]
+    },
+    "r5_400": {
+      "cpapp_size_bytes": 17617008,
+      "cpapp_sha256": "3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8",
+      "imager_rtti": [
+        "N6Camera6Imager14ImagerCtrlBaseE",
+        "N6Camera6Imager14ImagerDrvParamE",
+        "N6Camera6Imager15CetusSlvsecLinkE",
+        "N6Camera6Imager17CetusSlvsecDriverE",
+        "N6Camera6Imager21ImagerDrvParam_IMX451E",
+        "N6Camera6Imager6IMX45119C_ImagerCtrl_IMX451E"
+      ],
+      "mount_divided_info_modules": [
+        "Mount_DividedInfo_BreathingCorrectionData.cpp",
+        "Mount_DividedInfo_CamCurveData.cpp",
+        "Mount_DividedInfo_EclipseData.cpp",
+        "Mount_DividedInfo_FnoCorrectAbility.cpp",
+        "Mount_DividedInfo_FnoCorrectAbilityInfo.cpp",
+        "Mount_DividedInfo_IrisDrivabilityData.cpp",
+        "Mount_DividedInfo_SteadyShotInfo.cpp"
+      ]
+    },
+    "a6700_200": {
+      "cpapp_size_bytes": 17892024,
+      "cpapp_sha256": "61b7fe5c0ce227ea865d799b81fe77ae359b7c5dcd39d13c9c2241d9cad23559",
+      "imager_rtti": [
+        "N6Camera6Imager14ImagerCtrlBaseE",
+        "N6Camera6Imager14ImagerDrvParamE",
+        "N6Camera6Imager15CetusSlvsecLinkE",
+        "N6Camera6Imager17CetusSlvsecDriverE",
+        "N6Camera6Imager21ImagerDrvParam_IMX684E",
+        "N6Camera6Imager6IMX68419C_ImagerCtrl_IMX684E"
+      ],
+      "mount_divided_info_modules": [
+        "Mount_DividedInfo_BreathingCorrectionData.cpp",
+        "Mount_DividedInfo_CamCurveData.cpp",
+        "Mount_DividedInfo_EclipseData.cpp",
+        "Mount_DividedInfo_FnoCorrectAbility.cpp",
+        "Mount_DividedInfo_FnoCorrectAbilityInfo.cpp",
+        "Mount_DividedInfo_IrisDrivabilityData.cpp",
+        "Mount_DividedInfo_SteadyShotInfo.cpp"
+      ]
+    }
+  },
+  "sensor_readout_tables": {
+    "r6_102_IMX01D": {
+      "stride_bytes": 808,
+      "table_start_offset": "0xc1cbac",
+      "total_slots": 104,
+      "valid_mode_count": 90,
+      "empty_slot_count": 14,
+      "geometries": [
+        {
+          "width": 9984,
+          "height": 6656,
+          "aspect": 1.5,
+          "frame_width": 10092,
+          "frame_height": 6672,
+          "mode_count": 13
+        },
+        {
+          "width": 9984,
+          "height": 6656,
+          "aspect": 1.5,
+          "frame_width": 10088,
+          "frame_height": 6672,
+          "mode_count": 3
+        },
+        {
+          "width": 8192,
+          "height": 4608,
+          "aspect": 1.778,
+          "frame_width": 8728,
+          "frame_height": 4624,
+          "mode_count": 6
+        },
+        {
+          "width": 6528,
+          "height": 4352,
+          "aspect": 1.5,
+          "frame_width": 6624,
+          "frame_height": 4372,
+          "mode_count": 12
+        },
+        {
+          "width": 6308,
+          "height": 3548,
+          "aspect": 1.778,
+          "frame_width": 6624,
+          "frame_height": 3564,
+          "mode_count": 6
+        },
+        {
+          "width": 4992,
+          "height": 3328,
+          "aspect": 1.5,
+          "frame_width": 5046,
+          "frame_height": 3336,
+          "mode_count": 1
+        },
+        {
+          "width": 4980,
+          "height": 3320,
+          "aspect": 1.5,
+          "frame_width": 5046,
+          "frame_height": 3336,
+          "mode_count": 8
+        },
+        {
+          "width": 4980,
+          "height": 2800,
+          "aspect": 1.779,
+          "frame_width": 5046,
+          "frame_height": 2816,
+          "mode_count": 10
+        },
+        {
+          "width": 4552,
+          "height": 2560,
+          "aspect": 1.778,
+          "frame_width": 6624,
+          "frame_height": 2576,
+          "mode_count": 4
+        },
+        {
+          "width": 4552,
+          "height": 2560,
+          "aspect": 1.778,
+          "frame_width": 5046,
+          "frame_height": 2576,
+          "mode_count": 4
+        },
+        {
+          "width": 3328,
+          "height": 2216,
+          "aspect": 1.502,
+          "frame_width": 3364,
+          "frame_height": 2224,
+          "mode_count": 1
+        },
+        {
+          "width": 3328,
+          "height": 1108,
+          "aspect": 3.004,
+          "frame_width": 3364,
+          "frame_height": 1112,
+          "mode_count": 3
+        },
+        {
+          "width": 3328,
+          "height": 738,
+          "aspect": 4.509,
+          "frame_width": 3364,
+          "frame_height": 742,
+          "mode_count": 2
+        },
+        {
+          "width": 3312,
+          "height": 1860,
+          "aspect": 1.781,
+          "frame_width": 3364,
+          "frame_height": 1876,
+          "mode_count": 4
+        },
+        {
+          "width": 3264,
+          "height": 2176,
+          "aspect": 1.5,
+          "frame_width": 3316,
+          "frame_height": 2188,
+          "mode_count": 1
+        },
+        {
+          "width": 3144,
+          "height": 1768,
+          "aspect": 1.778,
+          "frame_width": 3316,
+          "frame_height": 1784,
+          "mode_count": 4
+        },
+        {
+          "width": 2176,
+          "height": 1448,
+          "aspect": 1.503,
+          "frame_width": 2212,
+          "frame_height": 1464,
+          "mode_count": 2
+        },
+        {
+          "width": 2176,
+          "height": 724,
+          "aspect": 3.006,
+          "frame_width": 2212,
+          "frame_height": 732,
+          "mode_count": 3
+        },
+        {
+          "width": 2176,
+          "height": 482,
+          "aspect": 4.515,
+          "frame_width": 2212,
+          "frame_height": 486,
+          "mode_count": 2
+        },
+        {
+          "width": 2048,
+          "height": 1364,
+          "aspect": 1.501,
+          "frame_width": 10092,
+          "frame_height": 1380,
+          "mode_count": 1
+        }
+      ]
+    },
+    "a7v_200_IMX910": {
+      "stride_bytes": 808,
+      "table_start_offset": "0xc0aa98",
+      "total_slots": 63,
+      "valid_mode_count": 63,
+      "empty_slot_count": 0,
+      "geometries": [
+        {
+          "width": 7008,
+          "height": 4672,
+          "aspect": 1.5,
+          "frame_width": 7066,
+          "frame_height": 4688,
+          "mode_count": 10
+        },
+        {
+          "width": 7008,
+          "height": 4672,
+          "aspect": 1.5,
+          "frame_width": 7040,
+          "frame_height": 4688,
+          "mode_count": 3
+        },
+        {
+          "width": 7008,
+          "height": 3942,
+          "aspect": 1.778,
+          "frame_width": 7066,
+          "frame_height": 3958,
+          "mode_count": 8
+        },
+        {
+          "width": 6000,
+          "height": 3378,
+          "aspect": 1.776,
+          "frame_width": 7066,
+          "frame_height": 3394,
+          "mode_count": 2
+        },
+        {
+          "width": 4608,
+          "height": 3072,
+          "aspect": 1.5,
+          "frame_width": 4656,
+          "frame_height": 3088,
+          "mode_count": 10
+        },
+        {
+          "width": 4608,
+          "height": 2590,
+          "aspect": 1.779,
+          "frame_width": 4656,
+          "frame_height": 2610,
+          "mode_count": 8
+        },
+        {
+          "width": 3916,
+          "height": 2204,
+          "aspect": 1.777,
+          "frame_width": 4656,
+          "frame_height": 2220,
+          "mode_count": 2
+        },
+        {
+          "width": 3536,
+          "height": 780,
+          "aspect": 4.533,
+          "frame_width": 3536,
+          "frame_height": 780,
+          "mode_count": 2
+        },
+        {
+          "width": 2334,
+          "height": 1554,
+          "aspect": 1.502,
+          "frame_width": 2354,
+          "frame_height": 1562,
+          "mode_count": 3
+        },
+        {
+          "width": 2334,
+          "height": 1314,
+          "aspect": 1.776,
+          "frame_width": 2354,
+          "frame_height": 1322,
+          "mode_count": 4
+        },
+        {
+          "width": 2334,
+          "height": 778,
+          "aspect": 3.0,
+          "frame_width": 2354,
+          "frame_height": 782,
+          "mode_count": 4
+        },
+        {
+          "width": 1532,
+          "height": 1022,
+          "aspect": 1.499,
+          "frame_width": 1556,
+          "frame_height": 1030,
+          "mode_count": 1
+        },
+        {
+          "width": 1532,
+          "height": 862,
+          "aspect": 1.777,
+          "frame_width": 1556,
+          "frame_height": 874,
+          "mode_count": 1
+        },
+        {
+          "width": 1532,
+          "height": 510,
+          "aspect": 3.004,
+          "frame_width": 1556,
+          "frame_height": 518,
+          "mode_count": 4
+        },
+        {
+          "width": 1280,
+          "height": 854,
+          "aspect": 1.499,
+          "frame_width": 7072,
+          "frame_height": 870,
+          "mode_count": 1
+        }
+      ]
+    }
+  },
+  "uxc_english_diff": {
+    "counts": {
+      "r6_102_keys": 12830,
+      "a7v_200_keys": 13018,
+      "r5_400_keys": 12763,
+      "r6_only_vs_a7v": 1,
+      "a7v_only_vs_r6": 189,
+      "shared_r6_a7v_different_text": 89,
+      "r6_only_vs_r5": 154
+    },
+    "r6_only_vs_a7v_entry": {
+      "bank": "_g",
+      "id": 33580219,
+      "text": "Playing back movie\nwith external device\u2026"
+    },
+    "all_89_shared_diffs_are_r6_c2pa_or_color_invert_placeholders": true,
+    "a7v_only_categories": {
+      "group_delete": 7,
+      "auto_capture_placeholders": 12,
+      "disp_hold_and_custom_screens": 25,
+      "other_ui_and_megapixel_labels": 48,
+      "white_balance_limitation_and_awb_speed": 30,
+      "focus_range_limiter_placeholders": 22,
+      "accessibility_color_correction_high_contrast": 24,
+      "star_af_placeholder": 1,
+      "usb_timecode_and_dual_port_placeholders": 13,
+      "raw_histogram_placeholders": 7
+    }
+  },
+  "runtime_tested": false
+}
