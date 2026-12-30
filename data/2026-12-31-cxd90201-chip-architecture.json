@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-31",
+  "runtime_tested": false,
+  "soc_codesign": "Sony Corporation / SOCIONEXT INC.",
+  "kernel_versions": {
+    "CXD90201_R6_1.02": "5.15.179",
+    "CXD90057_R5_4.00": "4.9.337"
+  },
+  "dmmcfg_hardware_codenames": {
+    "ILCE-7RM6_1.02": {
+      "bytes": 49628,
+      "sha256": "e02c0e4340cfd30778458169da4c44d37253127d312f46371b2147be628ddefd",
+      "label": "for ilc48g67m-argocp     2025/12/05 13:38:50"
+    },
+    "ILCE-7M5_2.00": {
+      "bytes": 43272,
+      "sha256": "25495a9fe63a9a5feaf8c0a623df721acb9c664b2b58ee02e18541f44fc3c5a6",
+      "label": "for ilc32g32m-argocp     2025/11/05 16:33:28"
+    },
+    "ILCE-7RM5_4.00": {
+      "bytes": 43608,
+      "sha256": "25fddda0e5951f84bdf60627131d6f866723c2ecce85cb4b4de165924b06ccdf",
+      "label": "for ilc32g32g61m-ipsxcp  2024/01/20 10:38:10"
+    },
+    "ILCE-6700_2.00": {
+      "bytes": 43972,
+      "sha256": "c1d7f0aa9032d4db816195985a15749970586a489b36a8ad43c335e54fba65cd",
+      "label": "for ilc8g8g26m-ipsxcp    2025/01/16 15:20:57"
+    }
+  },
+  "physical_memory_map": {
+    "ddr0_base": "0x200000000",
+    "ddr0_max_size": "0x1FE000000",
+    "ddr1_base": "0x600000000",
+    "ddr1_max_size": "0x1FE000000",
+    "supported_dts_memmaps": [
+      "3G",
+      "4G",
+      "6G",
+      "8G"
+    ],
+    "io_base": "0xF0000000",
+    "io_size": "0x0D010000",
+    "gicd_base": "0xF4400000",
+    "gicr_base": "0xF4480000",
+    "gpio_m_base": "0xF1A40000",
+    "gpio_c_base": "0xFC58E000",
+    "gpio_c_offset": 64,
+    "global_timer_hz": {
+      "CXD90201": 16000000,
+      "CXD90057": 2000000
+    },
+    "uart_clock_hz": {
+      "CXD90201": 96000000
+    }
+  },
+  "axi_interconnect_pbl_aic": {
+    "CXD90201_R6_1.02": {
+      "total_ports": 247,
+      "group_count": 8,
+      "groups": {
+        "G0": [
+          "CAM0_L0",
+          "CAM0_L1",
+          "CAM0_L2",
+          "CAM1_L0",
+          "CAM1_L1",
+          "CAM1_L2",
+          "CAMTDL0",
+          "CAMTDL1",
+          "CAMTDL2",
+          "CAMTDL3"
+        ],
+        "G1": [
+          "CAM0_L0",
+          "CAM0_L1",
+          "CAM0_L2",
+          "CAM1_L0",
+          "CAM1_L1",
+          "CAM1_L2",
+          "CAMTDL0",
+          "CAMTDL1",
+          "CAMTDL3",
+          "FOPD",
+          "PRC"
+        ],
+        "G2": [
+          "CLV0_L0",
+          "CLV0_L1",
+          "CLV0_L2",
+          "CLV1_L1",
+          "CLV1_L2",
+          "RDMAC"
+        ],
+        "G3": [
+          "DST0",
+          "DST1",
+          "DST2",
+          "DST3",
+          "DSTLV0",
+          "DSTLV1",
+          "VBBTDL",
+          "VBBTDLLV"
+        ],
+        "G4": [
+          "VBBTOP0",
+          "VBBTOP1",
+          "VBBTOP2",
+          "VBBTOP3"
+        ],
+        "G5": [
+          "CF",
+          "DCVP",
+          "GPE0",
+          "IDT",
+          "JPG0",
+          "SA1_0",
+          "SA1_1",
+          "SA1_2",
+          "SA1_3",
+          "SRC0",
+          "SRC1"
+        ],
+        "G6": [
+          "VPH"
+        ],
+        "G7": [
+          "AUDIO_CP",
+          "AUDIO_DSP2",
+          "CP_DMAC_CP",
+          "CP_MAIN_CPU",
+          "CP_SUB_CPU",
+          "DSP",
+          "EMMC_CP",
+          "LLVC_CP",
+          "MP_DMAC_CP",
+          "MP_MAIN_CPU_CP",
+          "MP_MEDIA_CP",
+          "PCIE4LC0_DATA_CP"
+        ]
+      }
+    },
+    "CXD90057_R5_4.00": {
+      "total_ports": 253,
+      "group_count": 15,
+      "groups": {
+        "G0": [
+          "CAM0_L0",
+          "CAM0_L1",
+          "CAM0_L2",
+          "CAM1_L0",
+          "CAM1_L1",
+          "CAM1_L2",
+          "CAMTDL0",
+          "CAMTDL1",
+          "CAMTDL2"
+        ],
+        "G1": [
+          "CAM0_L0",
+          "CAM0_L1",
+          "CAM0_L2",
+          "CAM1_L0",
+          "CAM1_L1",
+          "CAM1_L2",
+          "CAMTDL0",
+          "CAMTDL1",
+          "CAMTDL2"
+        ],
+        "G2": [
+          "CLV_L0",
+          "CLV_L1",
+          "CLV_L2"
+        ],
+        "G3": [
+          "DST0",
+          "DST1",
+          "DST2",
+          "DST3",
+          "TDL"
+        ],
+        "G4": [
+          "DSTLV0",
+          "DSTLV1",
+          "TDLLV"
+        ],
+        "G5": [
+          "MBL_ISP0",
+          "SPC_ISP0",
+          "SRC0_ISP0",
+          "SRCE0_ISP0",
+          "SRCE1_ISP0",
+          "VFX4B_ISP0"
+        ],
+        "G6": [
+          "MBL_ISP1",
+          "SPC_ISP1",
+          "SRC0_ISP1",
+          "SRCE0_ISP1",
+          "SRCE1_ISP1",
+          "VFX4B_ISP1"
+        ],
+        "G7": [
+          "MBL_ISP2",
+          "SPC_ISP2",
+          "SRC0_ISP2",
+          "SRCE0_ISP2",
+          "SRCE1_ISP2",
+          "VFX4B_ISP2"
+        ],
+        "G8": [
+          "MBL_ISP3",
+          "SPC_ISP3",
+          "SRC0_ISP3",
+          "SRCE0_ISP3",
+          "SRCE1_ISP3",
+          "VFX4B_ISP3"
+        ],
+        "G9": [
+          "APLS",
+          "FOPD",
+          "IDT",
+          "PRC",
+          "SRCD_DSP"
+        ],
+        "G10": [
+          "GPE0",
+          "GPE1",
+          "VFXMIX0",
+          "VFXMIX1",
+          "VFXMIX2"
+        ],
+        "G11": [
+          "DCVP",
+          "JPG0",
+          "JPG1",
+          "JPG2",
+          "JPG3",
+          "JPG4",
+          "SA1_0",
+          "SA1_1",
+          "SA1_2",
+          "SA1_3",
+          "SA1_4"
+        ],
+        "G12": [
+          "ABB",
+          "AUD",
+          "DPLEXT",
+          "DPLMON",
+          "SRCD_EXT"
+        ],
+        "G13": [
+          "VPH"
+        ],
+        "G14": [
+          "CPU",
+          "DMAC0",
+          "DMAC1",
+          "PCIE0",
+          "PCIE1",
+          "ZDMA"
+        ]
+      }
+    }
+  },
+  "power_gating_domains": [
+    "PG_LLVC",
+    "PG_NPU",
+    "PG_VBB",
+    "PG_VCD",
+    "PG_VDSP"
+  ],
+  "scu_clock_and_reset": {
+    "pll_count": 8,
+    "plls": [
+      {
+        "name": "pll0",
+        "parent": "C_CLK_IN",
+        "instance": 0
+      },
+      {
+        "name": "pll2_0",
+        "parent": "C_CLK_IN",
+        "instance": 4
+      },
+      {
+        "name": "pll2_1",
+        "parent": "\"gcrg4_0\"",
+        "instance": 5
+      },
+      {
+        "name": "pll3",
+        "parent": "M_CLK_IN",
+        "instance": 6
+      },
+      {
+        "name": "pll4",
+        "parent": "M_CLK_IN",
+        "instance": 7
+      },
+      {
+        "name": "pll5",
+        "parent": "\"m_clk_in/2\"",
+        "instance": 8
+      },
+      {
+        "name": "pll6",
+        "parent": "M_CLK_IN",
+        "instance": 9
+      },
+      {
+        "name": "pllsd",
+        "parent": "M_CLK_IN",
+        "instance": 14
+      }
+    ],
+    "clock_enum_count": 266,
+    "reset_enum_count": 158,
+    "security_and_dma_blocks": [
+      "ARM TZC-400 (4 AXI ports)",
+      "TZCMP0",
+      "TZCMP3",
+      "TRNG",
+      "OTP",
+      "CRYPT_E0",
+      "CRYPT_E1",
+      "CRYPT_XTS",
+      "FEC (fechw_drv.ko)",
+      "LDEC (ldec.ko)",
+      "S_SPI",
+      "S_SRAM",
+      "M_DMACS",
+      "M_DMAC1..4",
+      "COPY0..3",
+      "UHS2_0 (+SMMU)",
+      "UHS2_1 (+SMMU)",
+      "UHS1 (+SMMU)",
+      "USB20 (+SMMU)",
+      "CM_TPU0..5",
+      "CM_ADC",
+      "M_TIMER00..15",
+      "MS (legacy reset)"
+    ]
+  },
+  "pcie_controllers": [
+    {
+      "channel": 0,
+      "mmio": "0xf0000000",
+      "ip": "PCIE1L",
+      "lanes": 1,
+      "r6_kemco_binding": "pcie.speed0=1 (Wi-Fi 6E QCA2066)"
+    },
+    {
+      "channel": 1,
+      "mmio": "0xf0400000",
+      "ip": "PCIE2LM0",
+      "lanes": 2,
+      "r6_kemco_binding": "pcie.prsnt1=67,6 / pcie.perstR1=11,0 (CFexpress Slot 1)"
+    },
+    {
+      "channel": 2,
+      "mmio": "0xf0800000",
+      "ip": "PCIE2LM1",
+      "lanes": 2,
+      "r6_kemco_binding": "pcie.prsnt2=67,5 / pcie.perstR2=11,1 (CFexpress Slot 2)"
+    },
+    {
+      "channel": 3,
+      "mmio": "0xfc800000",
+      "ip": "PCIE4LC",
+      "lanes": 4,
+      "r6_kemco_binding": "skip-auto-probe, 16 DMA ch (4-lane RC/EP)"
+    },
+    {
+      "channel": 4,
+      "mmio": "0xfc000000",
+      "ip": "PCIE4LF",
+      "lanes": 4,
+      "r6_kemco_binding": "skip-auto-probe, 8 DMA ch (4-lane RC/EP)"
+    }
+  ],
+  "total_pcie_lanes_on_die": 13,
+  "auxiliary_coprocessors_and_firmware": {
+    "vdsp_firmware": {
+      "file": "nflasha3/image.vbf",
+      "runtime_path": "/system/image.vbf",
+      "bytes": 4604928,
+      "sha256": "0661379a6af1776d8b06550ca86e0946f435cb72d7d4447afd5c51ecc4b292e2",
+      "cpapp_evidence": [
+        "VdspDriver: Failed to load",
+        "/system/image.vbf",
+        "CC: cc_vdsp_cnn_lse_pre(): frc:0x%x frc2n"
+      ]
+    },
+    "subcpu2_firmware": {
+      "file": "nflasha3/subcpu2.bin",
+      "bytes": 510108,
+      "sha256": "acf7c6f6b8ffc537a7a549b282a19c3d2df856bf3c7148a8eb2acdd5c5bbe307",
+      "arch": "ARM32 (vector table 0xEA000043 / 0xE59FF0A4)",
+      "cpapp_evidence": [
+        "SubCPU2_Init",
+        "src/subcpu2_boot.cpp",
+        "N6Camera3ZPD7Control19SyncSequencerDualPdE",
+        "N6Camera3ZPD7Control18SyncSequencerMetalE",
+        "is_SubCPUIO.cpp"
+      ]
+    },
+    "bonobo_firmware": {
+      "file": "nflasha3/bonobo.bin",
+      "bytes": 172144,
+      "sha256": "76d1c3be2a4743b3a275e7af2f5eadbea99a028c9f4729ace5c0e7e293917f51",
+      "cpapp_evidence": [
+        "CAM_BONOBO",
+        "CAM_BONOBO_2_DL",
+        "CAM_BONOBO_3_DL",
+        "int_BONOBO_INT_REQ_Handler"
+      ]
+    },
+    "audio_dsp1_firmware": {
+      "file": "nflasha8/dsp1_txt.bin",
+      "bytes": 176412,
+      "sha256": "6cfe6b24f450366cb6ae2a69cb1454579bce1ba9d1f6553a2fb0afe7bf041a51",
+      "clock_parent": "lcrg7_0"
+    },
+    "audio_dsp2_firmware": {
+      "file_nflasha3": "nflasha3/dsp2_txt.bin",
+      "bytes_nflasha3": 596456,
+      "sha256_nflasha3": "ac76e60a0ff02735060bb6fbe14e0c7991b8b3f5850efc6486f9dff593ad9cb5",
+      "dtcm_bytes": 65536,
+      "itcm_bytes": 8192,
+      "vendor_toolchain": "Cadence Design Systems Tensilica (Hostless Framework 3.2.0.1)",
+      "clock_parent": "gcrg9_1",
+      "max_audio_modes": [
+        "i2s_192k_24bit_2ch",
+        "hdmi_dp_192k_24bit_2ch",
+        "PRO_RB_96K_32BIT_4CH_FLOAT"
+      ]
+    },
+    "wole_app": {
+      "file": "nflasha3/wole_app.dec",
+      "bytes": 38344,
+      "sha256": "266116fe3c6f493364473876987eaa4b850a25afff672121205f348d4d59638e",
+      "arch": "AArch64",
+      "bt_blobs_referenced": [
+        "hpbtfw21.tlv",
+        "hpnv21g.b8c",
+        "bt_conf.cnf"
+      ]
+    },
+    "darwin_mcu_tool": {
+      "file": "nflasha15/bin/ud_darwin_init.elf",
+      "bytes": 10136,
+      "sha256": "e2f296b22c3897565d5fd6c8af0c4b0dfc47b1df9172f0f216e8c9d8a9119052",
+      "evidence": [
+        "UD_COM_PIC",
+        "darwin_change_state",
+        "SIO_BAUD",
+        "usb_buspwric_ConnectBusPowerICWithDarwin"
+      ]
+    }
+  },
+  "appfw_imager_model_roster": [
+    "TYPE_IMAGER_MODEL_IMX01D",
+    "TYPE_IMAGER_MODEL_IMX223",
+    "TYPE_IMAGER_MODEL_IMX451",
+    "TYPE_IMAGER_MODEL_IMX473",
+    "TYPE_IMAGER_MODEL_IMX510",
+    "TYPE_IMAGER_MODEL_IMX610",
+    "TYPE_IMAGER_MODEL_IMX684",
+    "TYPE_IMAGER_MODEL_IMX710",
+    "TYPE_IMAGER_MODEL_IMX810",
+    "TYPE_IMAGER_MODEL_IMX910"
+  ],
+  "imx01d_dual_stripe_8k_example": {
+    "mode_pair": [
+      0,
+      1
+    ],
+    "active_raster": "8192x4608",
+    "left_stripe": {
+      "x": 0,
+      "width": 4200
+    },
+    "right_stripe": {
+      "x": 4176,
+      "width": 4136
+    },
+    "horizontal_overlap_px": 24
+  }
+}
