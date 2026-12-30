@@ -4,18 +4,18 @@ Public research into Sony A7R VI (ILCE-7RM6) firmware and A7R V (ILCE-7RM5) feat
 
 ## Current status
 
-As of 2026-12-29, Sony lists **4.00** for the A7R V and **1.02** for the A7R VI. The previously measured A7R VI Japanese download matches the local research copy byte for byte. [December 29 review](docs/research/2026-12-29-pal-recording-and-settings.md)
+As of 2026-12-30, Sony lists **4.00** for the A7R V and **1.02** for the A7R VI. The previously measured A7R VI Japanese download matches the local research copy byte for byte. [December 30 follow-up](docs/research/2026-12-29-pal-recording-and-settings.md#december-30-follow-up)
 
 | Target | Result | Evidence |
 | --- | --- | --- |
 | A7R VI 1.02 | The updated `a7iv` branch decrypted and extracted the official package. Internal model ID `0x50030030` and version `1.02` were verified. | [Offline extraction](docs/research/2026-12-01-r6-decryption-and-english-resources.md#offline-extraction) |
 | A7R VI English menu | The English, Japanese, Simplified Chinese, and Korean menu resources match on all 12,830 index keys. Sony excludes the language setting from CAMSET exports. Activation on a region-restricted body remains unverified. | [Regional packages and resources](docs/research/2026-12-07-regional-menu-resource-coverage.md) · [CAMSET and PMCA review](docs/research/2026-12-09-r6-camset-and-pmca-review.md) |
-| A7R VI open gate | Sony lists 16:9 rasters for 8K and 4K recording. Both Arcane Lantern catalogues checked December 29 omit the R6. | [Catalogue check](docs/research/2026-12-29-pal-recording-and-settings.md#camera-support-and-language) |
+| A7R VI open gate | Sony lists 16:9 rasters for 8K and 4K recording. Both Arcane Lantern catalogues checked December 30 omit the R6. | [Catalogue check](docs/research/2026-12-29-pal-recording-and-settings.md#camera-support-and-language) |
 | BIONZ XR2 comparison | A7 V 2.00 extraction and English resources verified. Sony's A7 V, A7R VI, and FX5 source archives contain closely related Linux 5.15.179 trees. | [Comparison and α6700 report](docs/research/2026-12-07-bionz-xr2-and-language-comparison.md) |
 | A7R V 4.00 | Decryption with `CXD90057_k8` and file extraction succeeded. Internal model ID `0x11030080` and version `4.00` were verified. | [Offline validation](docs/research/2026-11-05-fwtool-a7iv.md) |
 | A7R V video experiments | A PAL tester recorded 3840 × 2560 at 50p on 4.00 with intermittent activation and visible stretching. Earlier tests cover 23.98p, 25p, 59.94p, Big 6, and de-squeeze. | [50p evidence](docs/research/2026-12-29-pal-recording-and-settings.md#pal-50p-on-the-a7r-v) · [Earlier reports](docs/research/2026-12-26-a7rv-public-feature-status.md) |
 | RAW decoding | DNGLab 0.9.0 decoded all 21 public ARWs and preserved their pixel checksums through DNG conversion. Core Image rendered all 21 pairs on macOS 27.2.1. Samples identify R5 1.00 and R6 1.01. | [Decoder comparison](docs/research/2026-12-29-raw-decoding.md) |
-| Camera control and settings | Sony's Camera Remote SDK supports both models. Camset 0.7.4 ships an R5 4.00 definition and has no R6 definition. | [SDK support](docs/research/2026-12-26-a7rv-a7rvi-comparison.md#raw-software-and-camera-control) · [Camset check](docs/research/2026-12-29-pal-recording-and-settings.md#camera-support-and-language) |
+| Camera control and settings | Sony's Camera Remote SDK supports both models. Camset 0.7.5 ships an R5 4.00 definition and has no R6 definition. | [SDK support](docs/research/2026-12-26-a7rv-a7rvi-comparison.md#raw-software-and-camera-control) · [Camset check](docs/research/2026-12-29-pal-recording-and-settings.md#december-30-follow-up) |
 | A7 IV video and stills experiments | Public hardware reports cover 29.97p open gate, 5.8K-oversampled 4K 50p, RAW video, USB-C SSD recording, and faster electronic-shutter bursts. These results apply to the cited ILCE-7M4 builds. | [December 26 review](docs/research/2026-12-26-a7-iv-public-feature-status.md) |
 | Sony LUT Camera | Direct installation on A7R V or A7R VI is unverified. The project reports A6300 validation. | [LUT applicability](docs/research/2026-11-05-sony-lut-camera.md) |
 
