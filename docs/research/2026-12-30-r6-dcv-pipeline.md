@@ -212,3 +212,58 @@ inference, not proof; decisive test specified in §2.
 - Check whether still_macro/hdmiraw tables exist on retail units
   (absent from update package; may be generated or in another
   partition).
+
+## Stage-enable trace (2026-12-30, follow-up)
+
+Question: does capture sequencing / a hardware stage gate disable
+DCV below f/9, despite no aperture gating in `GetDcvpParam` and
+clamp behaviour in `dig_dcvp_psf_search` (dcv-psf-tables.md)?
+
+Method: capstone Thumb-2 disassembly of cpapp-b.bin (base
+0x0ae00000), movw/movt string-xref scan, BL-caller scan.
+
+Direct observations:
+
+- PREPAREDEV sequence state machines at fileoff 0x17e104
+  (`..._PREPARE_DCV_MBL_LSS_SPC`), 0x17e1dc (`..._PREPARE_DCV_MBL`),
+  0x17e274 (`..._PREPARE_DCV`), 0x17e32c (`..._PREPARE_ADJ_YC_L_BAL`)
+  switch on a state byte `[obj+0x27]` and log START/END; no
+  aperture/ISO comparison in these dispatchers. No BL callers and
+  no absolute function pointers found — sequence selection is
+  table/ID-registered (inference), so which sequence a given
+  capture runs was not traced to a condition.
+- `Stage_PrepareDeconv` is at 0x95d1dc. Its only early-exit guard
+  (0x95d218) calls thunk 0x976a82 → 0x6d4584; on return 0 the stage
+  returns success immediately (DCV skipped). The same guard is
+  called at 0x96055a in pipeline/SGC configuration code, gating a
+  config bit there too — one shared enable predicate.
+- Guard 0x6d4584 returns the AND of exactly three byte conditions:
+  (a) capture-context byte `[ctx+0x3eee] != 1`;
+  (b) global byte `0xc63d064 != 0`;
+  (c) capability byte `0xc629b84+0x20` bit0 set (same capability
+  word whose bit1 selects still_macro table, bit2 overrides
+  aperture axis). No aperture value, ISO, focal length, or focus
+  input is read. `ctx+0x3eee` sits in a copied settings-byte block
+  (0x3e98–0x3fxx, copy code at 0xabba80+) — a mode/format-class
+  byte (inference; exact semantics unverified, value 1 plausibly
+  a no-develop/RAW-only mode).
+- Sibling predicate 0x6d4634 (macro-table selection) likewise
+  reads only capability bit1 + context/global mode bytes.
+- `writeCamDcvSgcTable` code (0x47c93a+) branches on CAM index
+  (0/1/2) only.
+
+Verdict: **no aperture (or ISO) stage gate exists in the traced
+software path.** DCV enable is a mode/capability predicate:
+context mode byte != 1, a global enable byte, and capability
+bit0. When enabled, `Stage_PrepareDeconv` runs unconditionally
+and the clamped end kernel applies below f/9 / above f/12.5 at
+full strength, per the search trace. Remaining unverified:
+exact semantics of `ctx+0x3eee == 1` and global `0xc63d064`
+(which capture modes set them), PREPAREDEV sequence choice
+condition, and any purely hardware-side enable inside the DCV
+block not represented in cpapp-b (no evidence for one; the SGC
+config path uses the same software predicate).
+
+Limitations: sequence-selection registration not traced;
+mode-byte semantics inferred from position, not named. Nothing
+in clones/contrib modified.
