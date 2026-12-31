@@ -279,3 +279,92 @@ on a physical body.
    compare readout noise/rolling shutter against the entry-pair
    hypothesis; check whether dual gain is available in continuous
    standard Compressed (predicted no, if tied to `0x228=15` path).
+
+## Addendum 2026-12-30: CalcCaptureContIntervalTime traced (disassembly)
+
+Method: Thumb-2 disassembly (capstone) of cpapp-b.bin, load base
+`0x0ae00000` (verified in DCV caller trace). String xref for
+`FW: CalcCaptureContIntervalTime %d[ms]` at fileoff `0x182ddc`
+(movw/movt construction; no literal-pool pointer). The logged value
+is `r6`, returned by the wrapper at fileoff `0x9c9838`, which packs
+a parameter struct from its caller's context object and calls the
+core at fileoff `0x1a35b0`. A second wrapper at `0x9c98ee` packs
+the same struct from a different context layout (movie/other path).
+
+### Core structure (Direct observation)
+
+The core is a **max-of-terms table lookup, not a sum of budget
+terms**. It dispatches on a mode field (struct `+0x4`, via a table
+at VA `0xbb86e34` in a RAM segment not present in the file image):
+
+- Mode class 1: returns 0 (no interval constraint).
+- Mode class 2: `r5 = quantize_A(field+0x2c)`; if flag `+0x30`,
+  `r5 = max(r5, quantize_B(field+0x2c))`; if flag `+0x31`,
+  result `= max(r5, quantize_B(field+0x2c))`. If byte `+0x8` is
+  clear, returns 100 ms (or falls through to table path if byte
+  `+0x0` clear).
+- Other path (`+0x24 == 0`): selects among four pointer tables
+  (VA `0xbfaeb0c/eb2c/eb4c/eb6c`, RAM segment) indexed by
+  `(field+0x28, field+0x2c)` returning a byte/halfword interval,
+  or computes `1000 / field` (fps→ms) from one of four struct
+  fields selected by mode `+0x10` ∈ 0..3, then passes through the
+  same max-of-quantized-terms combination with flags
+  `+0x30/+0x31/+0x32`.
+
+The two quantizers (`0x97603c`, `0x976046`) are one function
+(`0x975f8c`) with a flag: it reads two global bytes at
+`0xc884f62+0xd8..0xdb` (mode/lens-class state, identity
+Unverified), derives a row `lr ≤ 2` and column
+`r5 = min(ip>>4, ip&0xf) ≤ 7`, and walks a table at VA
+`0xbb834f0` (row stride 32 B, 8 u32 columns) for the first entry
+≥ requested interval, returning it; default 200 ms on any
+out-of-range/error path. So allowed intervals are a 3×8 table
+quantized upward, indexed by global state — the table contents
+live in a RAM segment absent from the file image and could not be
+read statically (Unverified values; the 8/16/33/50/66/100/200 ms
+ladder from GetBurstFps below is the plausible column set).
+
+### GetBurstFps (Direct observation)
+
+Function at fileoff `0x976050` maps interval→fps exactly:
+8 ms→120, 16→60, 33→30, 50→20, 66→15, 100→10, 200→5; any other
+interval logs `GetBurstFps` error and yields 5. A special case
+(mode field == 4) maps interval ≤15→120, ≤33→60, ≤49→30 before
+the exact-match ladder. This confirms caps are interval-first:
+the fps a lens "gets" is whatever ladder rung the computed
+interval quantizes to.
+
+### Lens inputs (Inference, bounded)
+
+No iris-drive-time or af_drive_speed value enters the core
+arithmetically: the struct fields consumed are mode selectors,
+flags, table indices, and an fps divisor. Lens influence must
+therefore arrive pre-digested — the global bytes indexing the
+quantizer table and the wrapper's context fields are set upstream
+(where IrisDrivabilityData / af_drive_speed are consumed), and
+the interval emerges from table selection + max() + upward
+quantization, not from summing readout/AF/iris/shutter terms in
+this function. Aperture dependence likewise enters via upstream
+state, not arithmetic here. Which upstream writer sets the
+quantizer index bytes from lens-reported drivability is the
+remaining trace (Unverified).
+
+### Hard-coded exceptions (Direct observation)
+
+WorldFastest gating at fileoff `0x7a0124` is separate from the
+interval core: three NG reasons logged (`Not SCANLESS`, `is_afc`,
+`VX9109,VX8001 or DSC Lens`), each falling back to a default AF
+mode call. It gates an AF mode, not an fps rung, confirming the
+earlier reading: narrow per-lens-code exceptions exist beside,
+not inside, the interval computation.
+
+### Revised verdict
+
+AF-C caps = **interval table selection + upward quantization to
+the 8/16/33/50/66/100/200 ms ladder**, with lens/aperture
+influence pre-digested into mode/index state upstream of
+`CalcCaptureContIntervalTime`. No per-model fps table and no
+additive budget in the traced code. Confidence raised to
+moderate-high for the mechanism; table contents and the upstream
+index writers remain Unverified (RAM-segment tables, further
+caller trace needed).
