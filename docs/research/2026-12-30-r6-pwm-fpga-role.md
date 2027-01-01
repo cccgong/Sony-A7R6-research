@@ -2,6 +2,22 @@
 
 Open question #2 from `docs/findings.md`. Static analysis of ILCE-7RM6 firmware 1.02 only; no hardware access.
 
+> **Correction (2027-01-01): role and loader conclusions retracted.**
+> Upstream `366b734` (`docs/research/2027-01-01-xr2-ddr-channels-ibis-fpga-subcpu2-and-tee-internals.md`)
+> identifies this FPGA from `cpapp-b.bin` as the IBIS (TC) stabilizer
+> PWM FPGA: `tc_fpga_job_GetSramData` at `0x0b67f624` beside
+> `tc_bnb_MDCont.cpp`, BK4 `0x00fa02c6` staging address
+> `0x214dc2000` with a 52 KiB window (absent on A7 V), 7 R6-only
+> GPIOs, and a 42-state SPI programming state machine. A software
+> loader therefore exists and the role is IBIS PWM, not a MIPI
+> bridge. This record's string-based absence claim was wrong: the
+> loader references the bitstream by BK4/staging address, not by
+> filename, so filename greps could not see it. The Trellis
+> bitstream decode below (pad types, LUT usage, no BRAM) stands as
+> direct observation and should be reinterpreted against the IBIS
+> PWM role; the MIPI-bridge inference and candidate rejections do
+> not. The filename itself — `pwm_fpga` — was the correct hint.
+
 ## Inputs
 
 - `BODYDATA.DAT` 338,327,032 B, sha256 `831fa09a2839840cd0066fec2cc7ad68c0bb574ecd28ecd4305a64690eb454e9`

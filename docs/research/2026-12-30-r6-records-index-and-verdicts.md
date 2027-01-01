@@ -17,13 +17,14 @@ Record: `2026-12-30-r6-pwm-fpga-role.md`
 - Direct (Trellis decode, two independent decompressors agree):
   5× `OUTPUT_MIPI` pads (4 data + clock), 13 LVTTL inputs,
   2 differential input pairs, one PLL, no BRAM, 1,228/1,280 LUTs.
-- Direct: no software loader — zero `pwm_fpga`/`machxo`/`lattice`
-  references in cpapp-b/appFw/av-cam/kernel/BL31/TEE; slave-SPI
-  sysconfig enabled, consistent with factory/update programming.
-- Inference: MIPI D-PHY transmitter bridge (DSI to panel/EVF or CSI
-  re-transmission), not PWM actuator drive; IBIS/shutter/backlight
-  candidates rejected on I/O evidence. XR2 SoC already has native
-  LVDS + DSI, so sink identity remains Unverified.
+- **Corrected 2027-01-01:** upstream `366b734` identifies the FPGA
+  as the IBIS (TC) stabilizer PWM FPGA with a software loader
+  (`tc_fpga_job_GetSramData`, BK4 `0x00fa02c6` staging, 42-state
+  SPI programming state machine). This record's no-loader /
+  MIPI-bridge conclusions are retracted in the record itself; the
+  Trellis bitstream decode stands. Loader references the image by
+  BK4/staging address, not filename — filename greps were the
+  wrong absence test.
 
 ## Open question 3 — IMX01D sensor-mode struct (`0xc1cbac`, stride `0x328`)
 
